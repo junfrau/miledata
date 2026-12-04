@@ -85,16 +85,12 @@
         {
           "ratio": "1:1",
           "to": "IHG One Rewards",
-          "transferTime": "instant",
-          "bonusPct": 80,
-          "bonusExpires": "2026-12-03"
+          "transferTime": "instant"
         },
         {
           "ratio": "1:1",
           "to": "Wyndham Rewards",
-          "transferTime": "instant",
-          "bonusPct": 30,
-          "bonusExpires": "2026-12-03"
+          "transferTime": "instant"
         }
       ]
     },
@@ -585,5 +581,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-03"
+  "updatedAt": "2026-12-04"
 }
