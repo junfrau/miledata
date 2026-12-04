@@ -1,5 +1,5 @@
 {
-  "bonusUpdatedAt": "2026-12-03",
+  "bonusUpdatedAt": "2026-12-04",
   "cards": [
     {
       "annualFee": 95,
@@ -245,7 +245,7 @@
         "bonus": "75,000 miles + $300 travel credit",
         "description": "Earn 75,000 bonus miles after you spend $4,000 in the first 3 months, plus a $300 Capital One Travel credit in the first year [limited-time]",
         "estimatedValueUsd": 1688,
-        "note": "limited-time; ends Dec 7, 2026; $300 credit is first-year only",
+        "note": "limited-time; $300 credit is first-year only; official page states no end date as of 2026-12-04 (previously listed as ending Dec 7, 2026, not shown on the page today)",
         "spend": "$4,000 in 3 months"
       },
       "sourceNote": "seed-2026-09-27: 5x hotels/cars via Capital One Travel",
@@ -1224,17 +1224,17 @@
       "brand": "American",
       "isBusiness": false,
       "signupBonus": {
+        "bonus": "80,000 miles",
+        "spend": "$3,500 in 4 months",
+        "note": "limited-time offer",
+        "description": "Earn 80,000 AAdvantage bonus miles after $3,500 in purchases within the first 4 months of account opening (limited-time offer)",
+        "estimatedValueUsd": 1360
+      },
+      "previousSignupBonus": {
         "bonus": "50,000 miles",
         "spend": "$2,500 in 3 months",
         "description": "Earn 50,000 AAdvantage miles after you spend $2,500 in the first 3 months",
         "estimatedValueUsd": 850
-      },
-      "previousSignupBonus": {
-        "bonus": "80,000 miles",
-        "spend": "$3,500 in 4 months",
-        "description": "Earn 80,000 AAdvantage miles after you spend $3,500 in the first 4 months (limited-time offer)",
-        "estimatedValueUsd": 1360,
-        "note": "limited-time offer"
       },
       "airlineBonusMiles": 50000
     },
@@ -1678,6 +1678,6 @@
     }
   ],
   "notes": "Seed data for offline card-spec lookup. Travel multipliers reflect the highest commonly available rate including issuer travel portals. pointValueCpp values are third-party estimates (TPG/NerdWallet style valuations) as of Sep 2026, not issuer promises. signupBonus entries are a snapshot of publicly advertised welcome offers as of Sep 27, 2026; offers change frequently and limited-time flags may expire. Verify against issuer terms before applying.",
-  "updatedAt": "2026-12-03",
+  "updatedAt": "2026-12-04",
   "version": 1
 }
