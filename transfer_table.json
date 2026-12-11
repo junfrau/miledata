@@ -173,9 +173,7 @@
         },
         {
           "ratio": "1:1",
-          "to": "Marriott Bonvoy",
-          "bonusPct": 35,
-          "bonusExpires": "2026-12-10"
+          "to": "Marriott Bonvoy"
         },
         {
           "ratio": "1:1",
@@ -497,6 +495,12 @@
         },
         {
           "ratio": "1:1",
+          "to": "Lufthansa Group Miles & More",
+          "transferTime": "instant",
+          "note": "Added Dec 10, 2026; usually instant (up to 1 day); first US credit-card currency to partner with Miles & More"
+        },
+        {
+          "ratio": "1:1",
           "to": "Qatar Airways Privilege Club",
           "transferTime": "instant"
         },
@@ -581,5 +585,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-10"
+  "updatedAt": "2026-12-11"
 }
