@@ -143,9 +143,7 @@
         },
         {
           "ratio": "1:1",
-          "to": "Avianca LifeMiles",
-          "bonusPct": 10,
-          "bonusExpires": "2026-12-16"
+          "to": "Avianca LifeMiles"
         },
         {
           "ratio": "1:1.6",
@@ -586,5 +584,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-16"
+  "updatedAt": "2026-12-17"
 }
