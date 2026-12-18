@@ -12,10 +12,10 @@
           "transferTime": "instant"
         },
         {
+          "note": "10% bonus for Chase Air Canada Aeroplan cardmembers on single transfers of 50,000+ points (cap 25,000 bonus points/calendar year); ends Dec 31, 2026, benefit retired after 2026",
           "ratio": "1:1",
           "to": "Air Canada Aeroplan",
-          "transferTime": "instant",
-          "note": "10% bonus for Chase Air Canada Aeroplan cardmembers on single transfers of 50,000+ points (cap 25,000 bonus points/calendar year); ends Dec 31, 2026, benefit retired after 2026"
+          "transferTime": "instant"
         },
         {
           "ratio": "1:1",
@@ -28,11 +28,11 @@
           "transferTime": "instant"
         },
         {
+          "bonusExpires": "2026-12-30",
+          "bonusPct": 40,
           "ratio": "1:1",
           "to": "Virgin Atlantic Flying Club",
-          "transferTime": "~2 days",
-          "bonusPct": 40,
-          "bonusExpires": "2026-12-30"
+          "transferTime": "~2 days"
         },
         {
           "ratio": "1:1",
@@ -60,16 +60,16 @@
           "transferTime": "instant"
         },
         {
+          "note": "Added Nov 18, 2026; transfer time untested on day one",
           "ratio": "1:1",
           "to": "Qantas Frequent Flyer",
-          "transferTime": "next business day",
-          "note": "Added Nov 18, 2026; transfer time untested on day one"
+          "transferTime": "next business day"
         },
         {
+          "note": "Added Nov 18, 2026; transfer time untested on day one",
           "ratio": "1:1",
           "to": "Cathay Pacific Asia Miles",
-          "transferTime": "next business day",
-          "note": "Added Nov 18, 2026; transfer time untested on day one"
+          "transferTime": "next business day"
         },
         {
           "note": "4:3 for Sapphire Preferred / Ink Business Preferred / Ink Plus / Corporate Flex since Oct 1, 2026; Sapphire Reserve and Reserve for Business stay 1:1",
@@ -166,11 +166,11 @@
           "to": "Iberia Club"
         },
         {
-          "ratio": "1:2",
-          "to": "Hilton Honors",
-          "bonusPct": 30,
           "bonusExpires": "2026-12-31",
-          "note": "30% transfer bonus Dec 14-31, 2026 (1,000 MR = 2,600 Hilton); may be targeted - confirm on signed-in Amex transfer screen"
+          "bonusPct": 30,
+          "note": "30% transfer bonus Dec 14-31, 2026 (1,000 MR = 2,600 Hilton); may be targeted - confirm on signed-in Amex transfer screen",
+          "ratio": "1:2",
+          "to": "Hilton Honors"
         },
         {
           "ratio": "1:1",
@@ -185,9 +185,9 @@
           "to": "Leading Hotels of the World"
         },
         {
+          "note": "Added Nov 10, 2026; first non-travel MR transfer partner (Lifestyle category); 1,000 points = $10 FanCash (1c/pt); transfer time unconfirmed",
           "ratio": "1000:10",
-          "to": "Fanatics FanCash",
-          "note": "Added Nov 10, 2026; first non-travel MR transfer partner (Lifestyle category); 1,000 points = $10 FanCash (1c/pt); transfer time unconfirmed"
+          "to": "Fanatics FanCash"
         }
       ]
     },
@@ -283,9 +283,9 @@
           "transferTime": "instant"
         },
         {
+          "note": "1:0.7 on no-fee cards; transferTime unverified",
           "ratio": "1:1",
-          "to": "Virgin Red",
-          "note": "1:0.7 on no-fee cards; transferTime unverified"
+          "to": "Virgin Red"
         },
         {
           "ratio": "2:1",
@@ -340,21 +340,21 @@
           "transferTime": "instant"
         },
         {
+          "note": "Transfer bonus ended Oct 31, 2026 (ran +20% through 10/31/26)",
           "ratio": "1:1",
           "to": "British Airways Club",
-          "transferTime": "instant",
-          "note": "Transfer bonus ended Oct 31, 2026 (ran +20% through 10/31/26)"
+          "transferTime": "instant"
         },
         {
           "ratio": "1:1",
           "to": "Cathay Pacific Asia Miles"
         },
         {
-          "ratio": "2:1.5",
-          "to": "Copa Airlines ConnectMiles",
-          "bonusPct": 30,
           "bonusExpires": "2026-12-31",
-          "note": "Added Nov 2, 2026; 30% launch bonus extended through 11:59pm ET Dec 31, 2026 (975 miles per 1,000 Cap1 miles); Star Alliance partner"
+          "bonusPct": 30,
+          "note": "Added Nov 2, 2026; 30% launch bonus extended through 11:59pm ET Dec 31, 2026 (975 miles per 1,000 Cap1 miles); Star Alliance partner",
+          "ratio": "2:1.5",
+          "to": "Copa Airlines ConnectMiles"
         },
         {
           "note": "Devalued from 1:1 on Jan 13, 2026",
@@ -493,10 +493,10 @@
           "transferTime": "multi-day"
         },
         {
+          "note": "Added Dec 10, 2026; usually instant (up to 1 day); first US credit-card currency to partner with Miles & More",
           "ratio": "1:1",
           "to": "Lufthansa Group Miles & More",
-          "transferTime": "instant",
-          "note": "Added Dec 10, 2026; usually instant (up to 1 day); first US credit-card currency to partner with Miles & More"
+          "transferTime": "instant"
         },
         {
           "ratio": "1:1",
@@ -534,10 +534,10 @@
           "transferTime": "instant"
         },
         {
-          "to": "Amtrak Guest Rewards",
+          "note": "Added 2026-09-23",
           "ratio": "2:1",
-          "transferTime": "2 days",
-          "note": "Added 2026-09-23"
+          "to": "Amtrak Guest Rewards",
+          "transferTime": "2 days"
         },
         {
           "ratio": "3:2",
@@ -584,5 +584,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-17"
+  "updatedAt": "2026-12-18"
 }
