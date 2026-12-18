@@ -1,5 +1,5 @@
 {
-  "bonusUpdatedAt": "2026-12-10",
+  "bonusUpdatedAt": "2026-12-18",
   "cards": [
     {
       "annualFee": 95,
@@ -13,24 +13,24 @@
         "외식": 3,
         "주유": 1
       },
+      "isBusiness": false,
       "issuer": "Chase",
       "pointValueCpp": 2.05,
+      "previousSignupBonus": {
+        "bonus": "100,000 points",
+        "description": "Earn 100,000 bonus points after you spend $5,000 on purchases in the first 3 months",
+        "estimatedValueUsd": 2050,
+        "note": "Limited-time elevated offer (standard offer is 75,000 points); ending soon per TPG",
+        "spend": "$5,000 in 3 months"
+      },
       "rewardCurrency": "Ultimate Rewards",
       "signupBonus": {
         "bonus": "75,000 points",
-        "spend": "$5,000 in 3 months",
         "description": "Earn 75,000 bonus points after you spend $5,000 on purchases in the first 3 months",
-        "estimatedValueUsd": 1500
+        "estimatedValueUsd": 1500,
+        "spend": "$5,000 in 3 months"
       },
-      "sourceNote": "seed-2026-09-27",
-      "isBusiness": false,
-      "previousSignupBonus": {
-        "bonus": "100,000 points",
-        "spend": "$5,000 in 3 months",
-        "note": "Limited-time elevated offer (standard offer is 75,000 points); ending soon per TPG",
-        "description": "Earn 100,000 bonus points after you spend $5,000 on purchases in the first 3 months",
-        "estimatedValueUsd": 2050
-      }
+      "sourceNote": "seed-2026-09-27"
     },
     {
       "annualFee": 795,
@@ -44,8 +44,11 @@
         "외식": 3,
         "주유": 1
       },
+      "isBusiness": false,
       "issuer": "Chase",
+      "loungeAccess": "Chase Sapphire Lounges, Priority Pass, Air Canada Maple Leaf Lounges (select)",
       "pointValueCpp": 2.05,
+      "previousSignupBonus": null,
       "rewardCurrency": "Ultimate Rewards",
       "signupBonus": {
         "bonus": "100,000 points",
@@ -53,10 +56,7 @@
         "estimatedValueUsd": 2000,
         "spend": "$6,000 in 3 months"
       },
-      "sourceNote": "seed-2026-09-27",
-      "isBusiness": false,
-      "previousSignupBonus": null,
-      "loungeAccess": "Chase Sapphire Lounges, Priority Pass, Air Canada Maple Leaf Lounges (select)"
+      "sourceNote": "seed-2026-09-27"
     },
     {
       "annualFee": 0,
@@ -70,8 +70,10 @@
         "외식": 3,
         "주유": 1.5
       },
+      "isBusiness": false,
       "issuer": "Chase",
       "pointValueCpp": 1.0,
+      "previousSignupBonus": null,
       "rewardCurrency": "Cashback",
       "signupBonus": {
         "bonus": "$200",
@@ -79,9 +81,7 @@
         "estimatedValueUsd": 200,
         "spend": "$500 in 3 months"
       },
-      "sourceNote": "seed-2026-09-27",
-      "isBusiness": false,
-      "previousSignupBonus": null
+      "sourceNote": "seed-2026-09-27"
     },
     {
       "annualFee": 0,
@@ -95,25 +95,25 @@
         "외식": 3,
         "주유": 1
       },
+      "isBusiness": false,
       "issuer": "Chase",
       "pointValueCpp": 1.0,
-      "rewardCurrency": "Cashback",
-      "signupBonus": {
-        "bonus": "$200",
-        "spend": "$500 in 3 months",
-        "note": "",
-        "description": "Earn a $200 bonus after you spend $500 on purchases in the first 3 months",
-        "estimatedValueUsd": 200
-      },
-      "sourceNote": "seed-2026-09-27: 5% on rotating quarterly categories (up to $1500/qtr, activation required)",
-      "isBusiness": false,
       "previousSignupBonus": {
         "bonus": "$250",
         "description": "Earn a $250 bonus after you spend $500 on purchases in the first 3 months [limited-time, ends 9 AM EST Nov 5, 2026]",
         "estimatedValueUsd": 250,
         "note": "limited-time offer, ends 2026-11-05 (9 AM EST)",
         "spend": "$500 in 3 months"
-      }
+      },
+      "rewardCurrency": "Cashback",
+      "signupBonus": {
+        "bonus": "$200",
+        "description": "Earn a $200 bonus after you spend $500 on purchases in the first 3 months",
+        "estimatedValueUsd": 200,
+        "note": "",
+        "spend": "$500 in 3 months"
+      },
+      "sourceNote": "seed-2026-09-27: 5% on rotating quarterly categories (up to $1500/qtr, activation required)"
     },
     {
       "annualFee": 325,
@@ -127,8 +127,10 @@
         "외식": 4,
         "주유": 1
       },
+      "isBusiness": false,
       "issuer": "American Express",
       "pointValueCpp": 2.0,
+      "previousSignupBonus": null,
       "rewardCurrency": "Membership Rewards",
       "signupBonus": {
         "bonus": "up to 100,000 points",
@@ -137,9 +139,7 @@
         "note": "offer varies by applicant",
         "spend": "$8,000 in 6 months"
       },
-      "sourceNote": "seed-2026-09-27: 4x dining (up to $50k/yr), 4x US supermarkets (up to $25k/yr)",
-      "isBusiness": false,
-      "previousSignupBonus": null
+      "sourceNote": "seed-2026-09-27: 4x dining (up to $50k/yr), 4x US supermarkets (up to $25k/yr)"
     },
     {
       "annualFee": 895,
@@ -153,8 +153,11 @@
         "외식": 1,
         "주유": 1
       },
+      "isBusiness": false,
       "issuer": "American Express",
+      "loungeAccess": "Centurion, Priority Pass, Delta Sky Club",
       "pointValueCpp": 2.0,
+      "previousSignupBonus": null,
       "rewardCurrency": "Membership Rewards",
       "signupBonus": {
         "bonus": "up to 175,000 points",
@@ -163,10 +166,7 @@
         "note": "offer varies by applicant",
         "spend": "$12,000 in 6 months"
       },
-      "sourceNote": "seed-2026-09-27: 5x flights booked direct or via Amex Travel (up to $500k/yr)",
-      "isBusiness": false,
-      "previousSignupBonus": null,
-      "loungeAccess": "Centurion, Priority Pass, Delta Sky Club"
+      "sourceNote": "seed-2026-09-27: 5x flights booked direct or via Amex Travel (up to $500k/yr)"
     },
     {
       "annualFee": 95,
@@ -180,25 +180,25 @@
         "외식": 1,
         "주유": 3
       },
+      "isBusiness": false,
       "issuer": "American Express",
       "pointValueCpp": 1.0,
-      "rewardCurrency": "Cashback",
-      "signupBonus": {
-        "bonus": "$300 cash back",
-        "spend": "$3,000 in 6 months",
-        "note": "offer varies by applicant",
-        "description": "Earn $300 cash back after you spend $3,000 in purchases in the first 6 months of Card Membership",
-        "estimatedValueUsd": 300
-      },
-      "sourceNote": "seed-2026-09-27: 6% US supermarkets (up to $6k/yr), $0 intro annual fee first year",
-      "isBusiness": false,
       "previousSignupBonus": {
         "bonus": "$250 cash back",
-        "spend": "$3,000 in 6 months",
-        "note": "offer varies by applicant",
         "description": "Earn $250 cash back after you spend $3,000 in purchases in the first 6 months of Card Membership (offers vary by applicant)",
-        "estimatedValueUsd": 250
-      }
+        "estimatedValueUsd": 250,
+        "note": "offer varies by applicant",
+        "spend": "$3,000 in 6 months"
+      },
+      "rewardCurrency": "Cashback",
+      "signupBonus": {
+        "bonus": "up to $300 cash back",
+        "description": "Earn as high as $300 cash back after you spend $3,000 in purchases in the first 6 months of Card Membership (offers vary by applicant)",
+        "estimatedValueUsd": 300,
+        "note": "offer varies by applicant",
+        "spend": "$3,000 in 6 months"
+      },
+      "sourceNote": "seed-2026-09-27: 6% US supermarkets (up to $6k/yr), $0 intro annual fee first year"
     },
     {
       "annualFee": 395,
@@ -212,8 +212,11 @@
         "외식": 2,
         "주유": 2
       },
+      "isBusiness": false,
       "issuer": "Capital One",
+      "loungeAccess": "Priority Pass, Capital One Lounge",
       "pointValueCpp": 1.85,
+      "previousSignupBonus": null,
       "rewardCurrency": "Capital One Miles",
       "signupBonus": {
         "bonus": "75,000 miles",
@@ -221,10 +224,7 @@
         "estimatedValueUsd": 1388,
         "spend": "$4,000 in 3 months"
       },
-      "sourceNote": "seed-2026-09-27: 10x hotels/cars via Capital One Travel, 5x flights via portal",
-      "isBusiness": false,
-      "previousSignupBonus": null,
-      "loungeAccess": "Priority Pass, Capital One Lounge"
+      "sourceNote": "seed-2026-09-27: 10x hotels/cars via Capital One Travel, 5x flights via portal"
     },
     {
       "annualFee": 95,
@@ -238,8 +238,16 @@
         "외식": 2,
         "주유": 2
       },
+      "isBusiness": false,
       "issuer": "Capital One",
       "pointValueCpp": 1.85,
+      "previousSignupBonus": {
+        "bonus": "75,000 miles + $300 travel credit",
+        "description": "Earn 75,000 bonus miles after you spend $4,000 in the first 3 months, plus a $300 Capital One Travel credit in the first year [limited-time]",
+        "estimatedValueUsd": 1688,
+        "note": "limited-time; $300 credit is first-year only; official page states no end date as of 2026-12-04 (previously listed as ending Dec 7, 2026, not shown on the page today)",
+        "spend": "$4,000 in 3 months"
+      },
       "rewardCurrency": "Capital One Miles",
       "signupBonus": {
         "bonus": "75,000 miles",
@@ -247,15 +255,7 @@
         "estimatedValueUsd": 1388,
         "spend": "$4,000 in 3 months"
       },
-      "sourceNote": "seed-2026-09-27: 5x hotels/cars via Capital One Travel",
-      "isBusiness": false,
-      "previousSignupBonus": {
-        "bonus": "75,000 miles + $300 travel credit",
-        "description": "Earn 75,000 bonus miles after you spend $4,000 in the first 3 months, plus a $300 Capital One Travel credit in the first year [limited-time]",
-        "estimatedValueUsd": 1688,
-        "note": "limited-time; $300 credit is first-year only; official page states no end date as of 2026-12-04 (previously listed as ending Dec 7, 2026, not shown on the page today)",
-        "spend": "$4,000 in 3 months"
-      }
+      "sourceNote": "seed-2026-09-27: 5x hotels/cars via Capital One Travel"
     },
     {
       "annualFee": 0,
@@ -269,8 +269,10 @@
         "외식": 3,
         "주유": 1
       },
+      "isBusiness": false,
       "issuer": "Capital One",
       "pointValueCpp": 1.0,
+      "previousSignupBonus": null,
       "rewardCurrency": "Cashback",
       "signupBonus": {
         "bonus": "$200",
@@ -278,9 +280,7 @@
         "estimatedValueUsd": 200,
         "spend": "$500 in 3 months"
       },
-      "sourceNote": "seed-2026-09-27: 3% dining/entertainment/streaming/grocery (excl. superstores)",
-      "isBusiness": false,
-      "previousSignupBonus": null
+      "sourceNote": "seed-2026-09-27: 3% dining/entertainment/streaming/grocery (excl. superstores)"
     },
     {
       "annualFee": 95,
@@ -294,8 +294,10 @@
         "외식": 3,
         "주유": 3
       },
+      "isBusiness": false,
       "issuer": "Citi",
       "pointValueCpp": 1.8,
+      "previousSignupBonus": null,
       "rewardCurrency": "ThankYou Points",
       "signupBonus": {
         "bonus": "60,000 points",
@@ -303,9 +305,7 @@
         "estimatedValueUsd": 1080,
         "spend": "$4,000 in 3 months"
       },
-      "sourceNote": "seed-2026-09-27: 3x air/hotel/dining/supermarket/gas, 10x via Citi Travel",
-      "isBusiness": false,
-      "previousSignupBonus": null
+      "sourceNote": "seed-2026-09-27: 3x air/hotel/dining/supermarket/gas, 10x via Citi Travel"
     },
     {
       "annualFee": 0,
@@ -319,8 +319,10 @@
         "외식": 2,
         "주유": 2
       },
+      "isBusiness": false,
       "issuer": "Citi",
       "pointValueCpp": 1.0,
+      "previousSignupBonus": null,
       "rewardCurrency": "Cashback",
       "signupBonus": {
         "bonus": "$200 (20,000 points)",
@@ -328,9 +330,7 @@
         "estimatedValueUsd": 200,
         "spend": "$1,500 in 6 months"
       },
-      "sourceNote": "seed-2026-09-27: 2% (1% on purchase + 1% on payment)",
-      "isBusiness": false,
-      "previousSignupBonus": null
+      "sourceNote": "seed-2026-09-27: 2% (1% on purchase + 1% on payment)"
     },
     {
       "annualFee": 0,
@@ -344,8 +344,10 @@
         "외식": 2,
         "주유": 2
       },
+      "isBusiness": false,
       "issuer": "Wells Fargo",
       "pointValueCpp": 1.0,
+      "previousSignupBonus": null,
       "rewardCurrency": "Cashback",
       "signupBonus": {
         "bonus": "$100",
@@ -353,9 +355,7 @@
         "estimatedValueUsd": 100,
         "spend": "$500 in 3 months"
       },
-      "sourceNote": "seed-2026-09-27",
-      "isBusiness": false,
-      "previousSignupBonus": null
+      "sourceNote": "seed-2026-09-27"
     },
     {
       "annualFee": 95,
@@ -374,25 +374,25 @@
         "maxValueUsd": 280,
         "nights": 1
       },
+      "isBusiness": false,
       "issuer": "Chase",
       "pointValueCpp": 0.75,
+      "previousSignupBonus": {
+        "bonus": "200,000 points",
+        "description": "Earn 200,000 Bonus Points after you spend $3,000 in the first 3 months, plus up to $100 in airline statement credits through 6/30/2027.",
+        "estimatedValueUsd": 1500,
+        "note": "Limited-time 200,000-point offer, 'this week only' (still live 2026-11-12, past previously noted 11/11 end); plus up to $100 in airline statement credits after spending $500 on eligible airline purchases ($50 per half: spend $250 by 12/31/2026, another $50 on $250+ spend 1/1/2027-6/30/2027)",
+        "spend": "$3,000 in 3 months"
+      },
       "rewardCurrency": "Marriott Bonvoy",
       "signupBonus": {
         "bonus": "3 Free Night Awards (up to 50,000 pts each)",
-        "spend": "$3,000 in 3 months",
-        "note": "Limited-time special offer through 6/30/2027: get up to $100 in airline statement credits after spending $500 on eligible airline purchases ($50 per half: spend $250 by 12/31/2026, another $50 on $250+ spend 1/1/2027-6/30/2027)",
         "description": "Earn 3 Free Night Awards (up to 50,000 points each) after you spend $3,000 in the first 3 months, plus up to $100 in airline statement credits through 6/30/2027.",
-        "estimatedValueUsd": 1200
+        "estimatedValueUsd": 1200,
+        "note": "Limited-time special offer through 6/30/2027: get up to $100 in airline statement credits after spending $500 on eligible airline purchases ($50 per half: spend $250 by 12/31/2026, another $50 on $250+ spend 1/1/2027-6/30/2027)",
+        "spend": "$3,000 in 3 months"
       },
-      "sourceNote": "seed-2026-09-27: 6x Marriott stays, 3x dining/gas/grocery (first $6k/yr combined)",
-      "isBusiness": false,
-      "previousSignupBonus": {
-        "bonus": "200,000 points",
-        "spend": "$3,000 in 3 months",
-        "note": "Limited-time 200,000-point offer, 'this week only' (still live 2026-11-12, past previously noted 11/11 end); plus up to $100 in airline statement credits after spending $500 on eligible airline purchases ($50 per half: spend $250 by 12/31/2026, another $50 on $250+ spend 1/1/2027-6/30/2027)",
-        "description": "Earn 200,000 Bonus Points after you spend $3,000 in the first 3 months, plus up to $100 in airline statement credits through 6/30/2027.",
-        "estimatedValueUsd": 1500
-      }
+      "sourceNote": "seed-2026-09-27: 6x Marriott stays, 3x dining/gas/grocery (first $6k/yr combined)"
     },
     {
       "annualFee": 550,
@@ -411,8 +411,11 @@
         "maxValueUsd": null,
         "nights": 1
       },
+      "isBusiness": false,
       "issuer": "American Express",
+      "loungeAccess": "None",
       "pointValueCpp": 0.4,
+      "previousSignupBonus": null,
       "rewardCurrency": "Hilton Honors",
       "signupBonus": {
         "bonus": "200,000 points",
@@ -421,10 +424,7 @@
         "note": "limited-time, ends Jan 13, 2027",
         "spend": "$6,000 in 6 months"
       },
-      "sourceNote": "seed-2026-09-27: 14x Hilton stays, 7x flights/dining/car rentals",
-      "isBusiness": false,
-      "previousSignupBonus": null,
-      "loungeAccess": "None"
+      "sourceNote": "seed-2026-09-27: 14x Hilton stays, 7x flights/dining/car rentals"
     },
     {
       "annualFee": 95,
@@ -443,25 +443,25 @@
         "maxValueUsd": 255,
         "nights": 1
       },
+      "isBusiness": false,
       "issuer": "Chase",
       "pointValueCpp": 1.7,
+      "previousSignupBonus": {
+        "bonus": "4 Free Nights",
+        "description": "Earn 4 free nights at any Category 1-4 Hyatt hotel after spending $5,000 within the first 3 months of account opening",
+        "estimatedValueUsd": 1020,
+        "note": "limited-time offer",
+        "spend": "$5,000 in 3 months"
+      },
       "rewardCurrency": "World of Hyatt",
       "signupBonus": {
-        "bonus": "4 Free Nights",
-        "spend": "$5,000 in 3 months",
-        "note": "limited-time offer",
-        "description": "Earn 4 free nights at any Category 1-4 Hyatt hotel after spending $5,000 within the first 3 months of account opening",
-        "estimatedValueUsd": 1020
-      },
-      "sourceNote": "seed-2026-09-27: 4x Hyatt stays, 2x dining/airlines/transit/fitness",
-      "isBusiness": false,
-      "previousSignupBonus": {
         "bonus": "up to 60,000 points",
-        "description": "Earn up to 60,000 bonus points: 30,000 after $3,000 in 3 months, plus up to 30,000 more with 2x on up to $15,000 in 6 months",
+        "description": "Earn up to 60,000 bonus points: 30,000 after you spend $3,000 in the first 3 months, plus up to 30,000 more by earning 2 points per $1 in the first 6 months on purchases that normally earn 1 point, on up to $15,000 spent",
         "estimatedValueUsd": 1020,
         "note": "tiered",
         "spend": "$3,000 in 3 months, then $15,000 in 6 months"
-      }
+      },
+      "sourceNote": "seed-2026-09-27: 4x Hyatt stays, 2x dining/airlines/transit/fitness"
     },
     {
       "annualFee": 150,
@@ -480,25 +480,25 @@
         "maxValueUsd": 200,
         "nights": 1
       },
+      "isBusiness": false,
       "issuer": "Chase",
       "pointValueCpp": 0.6,
+      "previousSignupBonus": {
+        "bonus": "180,000 points",
+        "description": "Earn 180,000 bonus points after you spend $3,000 in the first 3 months, plus 10,000 more when you add an authorized user. Card revamped October 2026: anniversary free night cap raised to 50,000 points, new $100 F&B + $100 airline credits, fee raised to $150.",
+        "estimatedValueUsd": 1080,
+        "note": "10,000 points require adding an authorized user; limited-time, ends 2026-11-18",
+        "spend": "$3,000 in 3 months"
+      },
       "rewardCurrency": "IHG One Rewards",
       "signupBonus": {
         "bonus": "140,000 points",
-        "spend": "$3,000 in 3 months",
         "description": "Earn 140,000 bonus points after you spend $3,000 in the first 3 months, plus 10,000 more when you add an authorized user. Card revamped October 2026: anniversary free night cap raised to 50,000 points, new $100 F&B + $100 airline credits, fee raised to $150.",
         "estimatedValueUsd": 840,
-        "note": "10,000 points require adding an authorized user"
+        "note": "10,000 points require adding an authorized user",
+        "spend": "$3,000 in 3 months"
       },
-      "sourceNote": "seed-2026-09-27: 10x IHG stays, 5x travel/dining/gas",
-      "isBusiness": false,
-      "previousSignupBonus": {
-        "bonus": "180,000 points",
-        "spend": "$3,000 in 3 months",
-        "description": "Earn 180,000 bonus points after you spend $3,000 in the first 3 months, plus 10,000 more when you add an authorized user. Card revamped October 2026: anniversary free night cap raised to 50,000 points, new $100 F&B + $100 airline credits, fee raised to $150.",
-        "estimatedValueUsd": 1080,
-        "note": "10,000 points require adding an authorized user; limited-time, ends 2026-11-18"
-      }
+      "sourceNote": "seed-2026-09-27: 10x IHG stays, 5x travel/dining/gas"
     },
     {
       "airlineBonusMiles": 60000,
@@ -514,25 +514,25 @@
         "외식": 2,
         "주유": 1
       },
+      "isBusiness": false,
       "issuer": "Chase",
       "pointValueCpp": 1.2,
-      "rewardCurrency": "United MileagePlus",
-      "signupBonus": {
-        "bonus": "up to 80,000 miles",
-        "spend": "$3,000 in 3 months",
-        "description": "Earn up to 80,000 bonus miles: 70,000 after $3,000 in 3 months, plus 10,000 for adding an authorized user",
-        "estimatedValueUsd": 960,
-        "note": "10,000 miles for adding an authorized user; limited-time elevated offer"
-      },
-      "sourceNote": "seed-2026-09-27: $0 intro annual fee first year, 2x United/dining/hotels",
-      "isBusiness": false,
       "previousSignupBonus": {
         "bonus": "up to 60,000 miles",
         "description": "Earn up to 60,000 bonus miles: 50,000 after $3,000 in 3 months, plus 10,000 for adding an authorized user",
         "estimatedValueUsd": 720,
         "note": "10,000 miles require an authorized-user purchase",
         "spend": "$3,000 in 3 months"
-      }
+      },
+      "rewardCurrency": "United MileagePlus",
+      "signupBonus": {
+        "bonus": "up to 80,000 miles",
+        "description": "Earn up to 80,000 bonus miles: 70,000 after $3,000 in 3 months, plus 10,000 for adding an authorized user",
+        "estimatedValueUsd": 960,
+        "note": "10,000 miles for adding an authorized user; limited-time elevated offer",
+        "spend": "$3,000 in 3 months"
+      },
+      "sourceNote": "seed-2026-09-27: $0 intro annual fee first year, 2x United/dining/hotels"
     },
     {
       "airlineBonusMiles": 50000,
@@ -548,17 +548,10 @@
         "외식": 1,
         "주유": 1
       },
-      "issuer": "American Express",
-      "pointValueCpp": 1.2,
-      "rewardCurrency": "Delta SkyMiles",
-      "signupBonus": {
-        "bonus": "up to 125,000 miles",
-        "spend": "$5,000 in 6 months",
-        "description": "Earn up to 125,000 bonus miles after you spend $5,000 in purchases in the first 6 months",
-        "estimatedValueUsd": 1500
-      },
-      "sourceNote": "seed-2026-09-27: 3x Delta purchases",
       "isBusiness": false,
+      "issuer": "American Express",
+      "loungeAccess": "Delta Sky Club, Centurion",
+      "pointValueCpp": 1.2,
       "previousSignupBonus": {
         "bonus": "50,000 miles + 2 domestic round-trip Comfort certificates",
         "description": "Limited-time (ends Nov 4, 2026): 2 domestic round-trip Delta Comfort Flight Certificates plus 50,000 bonus miles after $10,000 in 6 months",
@@ -566,7 +559,14 @@
         "note": "limited-time, ends Nov 4, 2026",
         "spend": "$10,000 in 6 months"
       },
-      "loungeAccess": "Delta Sky Club, Centurion"
+      "rewardCurrency": "Delta SkyMiles",
+      "signupBonus": {
+        "bonus": "up to 125,000 miles",
+        "description": "Earn up to 125,000 bonus miles after you spend $5,000 in purchases in the first 6 months",
+        "estimatedValueUsd": 1500,
+        "spend": "$5,000 in 6 months"
+      },
+      "sourceNote": "seed-2026-09-27: 3x Delta purchases"
     },
     {
       "airlineBonusMiles": 125000,
@@ -582,8 +582,17 @@
         "외식": 1,
         "주유": 1
       },
+      "isBusiness": false,
       "issuer": "Citi",
+      "loungeAccess": "Admirals Club",
       "pointValueCpp": 1.7,
+      "previousSignupBonus": {
+        "bonus": "125,000 miles",
+        "description": "Earn 125,000 bonus miles after you spend $15,000 in the first 5 months [limited-time]",
+        "estimatedValueUsd": 1750,
+        "note": "limited-time",
+        "spend": "$15,000 in 5 months"
+      },
       "rewardCurrency": "American AAdvantage",
       "signupBonus": {
         "bonus": "80,000 miles",
@@ -592,16 +601,7 @@
         "note": "",
         "spend": "$8,000 in 3 months"
       },
-      "sourceNote": "seed-2026-09-27: 4x eligible AA purchases; fee raised from $595 in Aug 2026",
-      "isBusiness": false,
-      "previousSignupBonus": {
-        "bonus": "125,000 miles",
-        "description": "Earn 125,000 bonus miles after you spend $15,000 in the first 5 months [limited-time]",
-        "estimatedValueUsd": 1750,
-        "note": "limited-time",
-        "spend": "$15,000 in 5 months"
-      },
-      "loungeAccess": "Admirals Club"
+      "sourceNote": "seed-2026-09-27: 4x eligible AA purchases; fee raised from $595 in Aug 2026"
     },
     {
       "airlineBonusMiles": 70000,
@@ -617,1005 +617,1008 @@
         "외식": 1,
         "주유": 1
       },
+      "isBusiness": false,
       "issuer": "Bank of America",
       "pointValueCpp": 1.3,
+      "previousSignupBonus": {
+        "bonus": "50,000 points + $99 companion fare",
+        "description": "Limited-time online offer on BofA's card page: 50,000 bonus points + $99 companion fare (plus taxes/fees from $23) after $1,500 in purchases within the first 90 days",
+        "estimatedValueUsd": 720,
+        "note": "limited-time online offer",
+        "spend": "$1,500 in 90 days"
+      },
       "rewardCurrency": "Atmos Rewards",
       "signupBonus": {
         "bonus": "70,000 points + $99 companion fare",
-        "spend": "$2,500 in 90 days",
-        "note": "limited-time online offer",
         "description": "Limited-time online offer on BofA's card page: 70,000 bonus points + $99 companion fare (plus taxes/fees from $23) after $2,500 in purchases within the first 90 days",
-        "estimatedValueUsd": 980
-      },
-      "sourceNote": "seed-2026-09-27: formerly Alaska Airlines Visa Signature; 3x Alaska/Hawaiian purchases",
-      "isBusiness": false,
-      "previousSignupBonus": {
-        "bonus": "50,000 points + $99 companion fare",
-        "spend": "$1,500 in 90 days",
+        "estimatedValueUsd": 980,
         "note": "limited-time online offer",
-        "description": "Limited-time online offer on BofA's card page: 50,000 bonus points + $99 companion fare (plus taxes/fees from $23) after $1,500 in purchases within the first 90 days",
-        "estimatedValueUsd": 720
-      }
+        "spend": "$2,500 in 90 days"
+      },
+      "sourceNote": "seed-2026-09-27: formerly Alaska Airlines Visa Signature; 3x Alaska/Hawaiian purchases"
     },
     {
-      "issuer": "Chase",
-      "cardName": "Marriott Bonvoy Bold",
-      "applyUrl": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bold",
       "annualFee": 0,
-      "rewardCurrency": "Marriott Bonvoy",
-      "categoryMultipliers": {
-        "외식": 2,
-        "여행": 3,
-        "마트/식료품": 2,
-        "주유": 1,
-        "기타": 1
-      },
-      "pointValueCpp": 0.75,
-      "sourceNote": "seed-2026-09-28: 45,000 points after $1,000 in 3 months; $0 annual fee; 3x at Marriott, 2x on grocery/rideshare/select food delivery/streaming/internet-cable-phone, 1x other",
+      "applyUrl": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bold",
+      "brand": "Marriott",
+      "cardName": "Marriott Bonvoy Bold",
       "category": "hotel",
+      "categoryMultipliers": {
+        "기타": 1,
+        "마트/식료품": 2,
+        "여행": 3,
+        "외식": 2,
+        "주유": 1
+      },
       "isBusiness": false,
+      "issuer": "Chase",
+      "pointValueCpp": 0.75,
+      "previousSignupBonus": null,
+      "rewardCurrency": "Marriott Bonvoy",
       "signupBonus": {
         "bonus": "45,000 points",
-        "spend": "$1,000 in 3 months",
         "description": "Earn 45,000 points after you spend $1,000 in 3 months",
-        "estimatedValueUsd": 340
+        "estimatedValueUsd": 340,
+        "spend": "$1,000 in 3 months"
       },
-      "previousSignupBonus": null,
-      "brand": "Marriott"
+      "sourceNote": "seed-2026-09-28: 45,000 points after $1,000 in 3 months; $0 annual fee; 3x at Marriott, 2x on grocery/rideshare/select food delivery/streaming/internet-cable-phone, 1x other"
     },
     {
-      "issuer": "Chase",
-      "cardName": "Marriott Bonvoy Bountiful",
+      "annualFee": 250,
       "applyUrl": "https://creditcards.chase.com/travel-credit-cards/marriott-bonvoy/bountiful",
-      "annualFee": 250,
-      "rewardCurrency": "Marriott Bonvoy",
-      "categoryMultipliers": {
-        "외식": 4,
-        "여행": 6,
-        "마트/식료품": 4,
-        "주유": 2,
-        "기타": 2
-      },
-      "pointValueCpp": 0.75,
-      "sourceNote": "seed-2026-09-28: 85,000 points after $4,000 in 3 months; 6x Marriott, 4x dining/grocery (first $15k/yr combined), 2x other; $15k/yr spend free night is conditional, not automatic; unverified-2026-09-28",
+      "brand": "Marriott",
+      "cardName": "Marriott Bonvoy Bountiful",
       "category": "hotel",
+      "categoryMultipliers": {
+        "기타": 2,
+        "마트/식료품": 4,
+        "여행": 6,
+        "외식": 4,
+        "주유": 2
+      },
       "isBusiness": false,
+      "issuer": "Chase",
+      "pointValueCpp": 0.75,
+      "previousSignupBonus": null,
+      "rewardCurrency": "Marriott Bonvoy",
       "signupBonus": {
         "bonus": "85,000 points",
-        "spend": "$4,000 in 3 months",
         "description": "Earn 85,000 points after you spend $4,000 in 3 months",
-        "estimatedValueUsd": 640
+        "estimatedValueUsd": 640,
+        "spend": "$4,000 in 3 months"
       },
-      "previousSignupBonus": null,
-      "brand": "Marriott"
+      "sourceNote": "seed-2026-09-28: 85,000 points after $4,000 in 3 months; 6x Marriott, 4x dining/grocery (first $15k/yr combined), 2x other; $15k/yr spend free night is conditional, not automatic; unverified-2026-09-28"
     },
     {
-      "issuer": "American Express",
-      "cardName": "Marriott Bonvoy Bevy",
-      "applyUrl": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-bevy/",
       "annualFee": 250,
-      "rewardCurrency": "Marriott Bonvoy",
-      "categoryMultipliers": {
-        "외식": 4,
-        "여행": 6,
-        "마트/식료품": 4,
-        "주유": 2,
-        "기타": 2
-      },
-      "pointValueCpp": 0.75,
-      "sourceNote": "seed-2026-09-28: limited-time 125,000 points + $150 statement credit after $5,000 in 6 months, ends 2026-09-30; $250 annual fee; 6x Marriott, 4x restaurants/U.S. supermarkets (up to $15k/yr combined), 2x other; $15k/yr spend free night is conditional, not automatic",
+      "applyUrl": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-bevy/",
+      "brand": "Marriott",
+      "cardName": "Marriott Bonvoy Bevy",
       "category": "hotel",
-      "isBusiness": false,
-      "signupBonus": {
-        "bonus": "85,000 points",
-        "spend": "$5,000 in 6 months",
-        "description": "Earn 85,000 points after you spend $5,000 in 6 months.",
-        "estimatedValueUsd": 638
+      "categoryMultipliers": {
+        "기타": 2,
+        "마트/식료품": 4,
+        "여행": 6,
+        "외식": 4,
+        "주유": 2
       },
+      "isBusiness": false,
+      "issuer": "American Express",
+      "pointValueCpp": 0.75,
       "previousSignupBonus": {
         "bonus": "150,000 points + $250 statement credit",
-        "spend": "$5,000 in 6 months",
         "description": "Earn 150,000 points + $250 statement credit after you spend $5,000 in 6 months. Limited-time offer ends 2027-01-13.",
         "estimatedValueUsd": 1375,
-        "note": "limited-time, ends 2027-01-13"
+        "note": "limited-time, ends 2027-01-13",
+        "spend": "$5,000 in 6 months"
       },
-      "brand": "Marriott"
+      "rewardCurrency": "Marriott Bonvoy",
+      "signupBonus": {
+        "bonus": "85,000 points",
+        "description": "Earn 85,000 points after you spend $5,000 in 6 months.",
+        "estimatedValueUsd": 638,
+        "spend": "$5,000 in 6 months"
+      },
+      "sourceNote": "seed-2026-09-28: limited-time 125,000 points + $150 statement credit after $5,000 in 6 months, ends 2026-09-30; $250 annual fee; 6x Marriott, 4x restaurants/U.S. supermarkets (up to $15k/yr combined), 2x other; $15k/yr spend free night is conditional, not automatic"
     },
     {
-      "issuer": "American Express",
-      "cardName": "Marriott Bonvoy Brilliant",
-      "applyUrl": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-brilliant/",
       "annualFee": 650,
-      "rewardCurrency": "Marriott Bonvoy",
-      "categoryMultipliers": {
-        "외식": 3,
-        "여행": 6,
-        "마트/식료품": 2,
-        "주유": 2,
-        "기타": 2
-      },
-      "pointValueCpp": 0.75,
-      "sourceNote": "seed-2026-09-28: limited-time 150,000 points + $250 statement credit after $6,000 in 6 months, ends 2026-09-30; $650 annual fee; 6x Marriott, 3x restaurants/flights, 2x other; automatic annual free night up to 85,000 points after renewal month",
-      "category": "hotel",
-      "isBusiness": false,
-      "signupBonus": {
-        "bonus": "100,000 points",
-        "spend": "$6,000 in 6 months",
-        "description": "Earn 100,000 points after you spend $6,000 in 6 months. Limited-time 150,000 + $250 statement credit offer ended 2026-09-30.",
-        "estimatedValueUsd": 750
-      },
-      "previousSignupBonus": {
-        "bonus": "150,000 points + $250 statement credit",
-        "spend": "$6,000 in 6 months",
-        "description": "Earn 150,000 points + $250 statement credit after you spend $6,000 in 6 months",
-        "estimatedValueUsd": 1380,
-        "note": "limited-time, ends 2026-09-30"
-      },
+      "applyUrl": "https://www.americanexpress.com/us/credit-cards/card/marriott-bonvoy-brilliant/",
       "brand": "Marriott",
+      "cardName": "Marriott Bonvoy Brilliant",
+      "category": "hotel",
+      "categoryMultipliers": {
+        "기타": 2,
+        "마트/식료품": 2,
+        "여행": 6,
+        "외식": 3,
+        "주유": 2
+      },
       "hotelFreeNight": {
         "maxValueUsd": 595,
         "nights": 1
       },
-      "loungeAccess": "None"
+      "isBusiness": false,
+      "issuer": "American Express",
+      "loungeAccess": "None",
+      "pointValueCpp": 0.75,
+      "previousSignupBonus": {
+        "bonus": "150,000 points + $250 statement credit",
+        "description": "Earn 150,000 points + $250 statement credit after you spend $6,000 in 6 months",
+        "estimatedValueUsd": 1380,
+        "note": "limited-time, ends 2026-09-30",
+        "spend": "$6,000 in 6 months"
+      },
+      "rewardCurrency": "Marriott Bonvoy",
+      "signupBonus": {
+        "bonus": "100,000 points",
+        "description": "Earn 100,000 points after you spend $6,000 in 6 months. Limited-time 150,000 + $250 statement credit offer ended 2026-09-30.",
+        "estimatedValueUsd": 750,
+        "spend": "$6,000 in 6 months"
+      },
+      "sourceNote": "seed-2026-09-28: limited-time 150,000 points + $250 statement credit after $6,000 in 6 months, ends 2026-09-30; $650 annual fee; 6x Marriott, 3x restaurants/flights, 2x other; automatic annual free night up to 85,000 points after renewal month"
     },
     {
-      "issuer": "American Express",
-      "cardName": "Marriott Bonvoy Business",
-      "applyUrl": "https://apply.americanexpress.com/marriottbonvoymclp9/",
       "annualFee": 125,
-      "rewardCurrency": "Marriott Bonvoy",
-      "categoryMultipliers": {
-        "외식": 4,
-        "여행": 6,
-        "마트/식료품": 2,
-        "주유": 4,
-        "기타": 2
-      },
-      "pointValueCpp": 0.75,
-      "sourceNote": "seed-2026-09-28: limited-time 100,000 points + 1 Free Night Award (up to 50,000 points) after $8,000 in 6 months, ends 2026-11-04; $125 annual fee; 6x Marriott, 4x restaurants/U.S. gas/U.S. wireless/U.S. shipping, 2x other; automatic annual free night up to 35,000 points; per-card page URL not confirmed, unverified-2026-09-28",
-      "category": "hotel",
-      "isBusiness": true,
-      "signupBonus": {
-        "bonus": "75,000 points",
-        "spend": "$6,000 in 6 months",
-        "description": "Earn 75,000 points after you spend $6,000 in purchases in the first 6 months",
-        "estimatedValueUsd": 563
-      },
-      "previousSignupBonus": {
-        "bonus": "100,000 points + 1 Free Night Award (up to 50,000 points)",
-        "spend": "$8,000 in 6 months",
-        "description": "Earn 100,000 points + 1 Free Night Award (up to 50,000 points) after you spend $8,000 in 6 months",
-        "estimatedValueUsd": 1150,
-        "note": "limited-time, ends 2026-11-04"
-      },
+      "applyUrl": "https://apply.americanexpress.com/marriottbonvoymclp9/",
       "brand": "Marriott",
+      "cardName": "Marriott Bonvoy Business",
+      "category": "hotel",
+      "categoryMultipliers": {
+        "기타": 2,
+        "마트/식료품": 2,
+        "여행": 6,
+        "외식": 4,
+        "주유": 4
+      },
       "hotelFreeNight": {
         "maxValueUsd": 245,
         "nights": 1
-      }
+      },
+      "isBusiness": true,
+      "issuer": "American Express",
+      "pointValueCpp": 0.75,
+      "previousSignupBonus": {
+        "bonus": "100,000 points + 1 Free Night Award (up to 50,000 points)",
+        "description": "Earn 100,000 points + 1 Free Night Award (up to 50,000 points) after you spend $8,000 in 6 months",
+        "estimatedValueUsd": 1150,
+        "note": "limited-time, ends 2026-11-04",
+        "spend": "$8,000 in 6 months"
+      },
+      "rewardCurrency": "Marriott Bonvoy",
+      "signupBonus": {
+        "bonus": "75,000 points",
+        "description": "Earn 75,000 points after you spend $6,000 in purchases in the first 6 months",
+        "estimatedValueUsd": 563,
+        "spend": "$6,000 in 6 months"
+      },
+      "sourceNote": "seed-2026-09-28: limited-time 100,000 points + 1 Free Night Award (up to 50,000 points) after $8,000 in 6 months, ends 2026-11-04; $125 annual fee; 6x Marriott, 4x restaurants/U.S. gas/U.S. wireless/U.S. shipping, 2x other; automatic annual free night up to 35,000 points; per-card page URL not confirmed, unverified-2026-09-28"
     },
     {
-      "issuer": "American Express",
-      "cardName": "Hilton Honors",
-      "applyUrl": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/",
       "annualFee": 0,
-      "rewardCurrency": "Hilton Honors",
-      "categoryMultipliers": {
-        "외식": 5,
-        "여행": 7,
-        "마트/식료품": 5,
-        "주유": 5,
-        "기타": 3
-      },
-      "pointValueCpp": 0.4,
-      "sourceNote": "seed-2026-09-28: best-known publicized offer: 70,000 points + 1 Free Night Reward after $2,000 in 6 months (limited-time, ends 2027-01-13); $0 annual fee; 7x Hilton, 5x U.S. restaurants/supermarkets/gas, 3x other; unverified-2026-09-28",
+      "applyUrl": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors/",
+      "brand": "Hilton",
+      "cardName": "Hilton Honors",
       "category": "hotel",
+      "categoryMultipliers": {
+        "기타": 3,
+        "마트/식료품": 5,
+        "여행": 7,
+        "외식": 5,
+        "주유": 5
+      },
       "isBusiness": false,
+      "issuer": "American Express",
+      "pointValueCpp": 0.4,
+      "previousSignupBonus": null,
+      "rewardCurrency": "Hilton Honors",
       "signupBonus": {
         "bonus": "70,000 points + 1 Free Night Reward",
-        "spend": "$2,000 in 6 months",
         "description": "Earn 70,000 points + 1 Free Night Reward after you spend $2,000 in 6 months",
         "estimatedValueUsd": 530,
-        "note": "limited-time, ends 2027-01-13"
+        "note": "limited-time, ends 2027-01-13",
+        "spend": "$2,000 in 6 months"
       },
-      "previousSignupBonus": null,
-      "brand": "Hilton"
+      "sourceNote": "seed-2026-09-28: best-known publicized offer: 70,000 points + 1 Free Night Reward after $2,000 in 6 months (limited-time, ends 2027-01-13); $0 annual fee; 7x Hilton, 5x U.S. restaurants/supermarkets/gas, 3x other; unverified-2026-09-28"
     },
     {
-      "issuer": "American Express",
-      "cardName": "Hilton Honors Surpass",
-      "applyUrl": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/",
       "annualFee": 150,
-      "rewardCurrency": "Hilton Honors",
-      "categoryMultipliers": {
-        "외식": 6,
-        "여행": 12,
-        "마트/식료품": 6,
-        "주유": 6,
-        "기타": 3
-      },
-      "pointValueCpp": 0.4,
-      "sourceNote": "seed-2026-09-28: $0 intro first year then $150; 12x Hilton, 6x U.S. restaurants/supermarkets/gas, 4x U.S. online retail, 3x other; $15k/yr spend free night is conditional, not automatic; bonus from best-known publicized offer: 130,000 points + 1 Free Night Reward after $3,000 in 6 months (ends 2027-01-13); unverified-2026-09-28",
+      "applyUrl": "https://www.americanexpress.com/us/credit-cards/card/hilton-honors-surpass/",
+      "brand": "Hilton",
+      "cardName": "Hilton Honors Surpass",
       "category": "hotel",
+      "categoryMultipliers": {
+        "기타": 3,
+        "마트/식료품": 6,
+        "여행": 12,
+        "외식": 6,
+        "주유": 6
+      },
       "isBusiness": false,
+      "issuer": "American Express",
+      "pointValueCpp": 0.4,
+      "previousSignupBonus": null,
+      "rewardCurrency": "Hilton Honors",
       "signupBonus": {
         "bonus": "130,000 points + 1 Free Night Reward",
-        "spend": "$3,000 in 6 months",
         "description": "Earn 130,000 points + 1 Free Night Reward after you spend $3,000 in 6 months",
         "estimatedValueUsd": 770,
-        "note": "limited-time, ends 2027-01-13"
+        "note": "limited-time, ends 2027-01-13",
+        "spend": "$3,000 in 6 months"
       },
-      "previousSignupBonus": null,
-      "brand": "Hilton"
+      "sourceNote": "seed-2026-09-28: $0 intro first year then $150; 12x Hilton, 6x U.S. restaurants/supermarkets/gas, 4x U.S. online retail, 3x other; $15k/yr spend free night is conditional, not automatic; bonus from best-known publicized offer: 130,000 points + 1 Free Night Reward after $3,000 in 6 months (ends 2027-01-13); unverified-2026-09-28"
     },
     {
-      "issuer": "Chase",
-      "cardName": "World of Hyatt Business",
-      "applyUrl": "https://creditcards.chase.com/business-credit-cards/world-of-hyatt/hyatt-business-card",
       "annualFee": 199,
-      "rewardCurrency": "World of Hyatt",
-      "categoryMultipliers": {
-        "외식": 2,
-        "여행": 4,
-        "마트/식료품": 2,
-        "주유": 2,
-        "기타": 1
-      },
-      "pointValueCpp": 1.7,
-      "sourceNote": "seed-2026-09-28: 70,000 points after $7,000 in 3 months; $199 annual fee; 4x at Hyatt (up to 9 total with base points), 2x top three of eight spend categories each quarter, 2x fitness/gym, 1x other",
+      "applyUrl": "https://creditcards.chase.com/business-credit-cards/world-of-hyatt/hyatt-business-card",
+      "brand": "Hyatt",
+      "cardName": "World of Hyatt Business",
       "category": "hotel",
+      "categoryMultipliers": {
+        "기타": 1,
+        "마트/식료품": 2,
+        "여행": 4,
+        "외식": 2,
+        "주유": 2
+      },
       "isBusiness": true,
+      "issuer": "Chase",
+      "pointValueCpp": 1.7,
+      "previousSignupBonus": null,
+      "rewardCurrency": "World of Hyatt",
       "signupBonus": {
         "bonus": "70,000 points",
-        "spend": "$7,000 in 3 months",
         "description": "Earn 70,000 points after you spend $7,000 in 3 months",
-        "estimatedValueUsd": 1190
+        "estimatedValueUsd": 1190,
+        "spend": "$7,000 in 3 months"
       },
-      "previousSignupBonus": null,
-      "brand": "Hyatt"
+      "sourceNote": "seed-2026-09-28: 70,000 points after $7,000 in 3 months; $199 annual fee; 4x at Hyatt (up to 9 total with base points), 2x top three of eight spend categories each quarter, 2x fitness/gym, 1x other"
     },
     {
-      "issuer": "Chase",
-      "cardName": "IHG One Rewards Credit Card",
-      "applyUrl": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/traveler",
       "annualFee": 0,
-      "rewardCurrency": "IHG One Rewards",
-      "categoryMultipliers": {
-        "외식": 3,
-        "여행": 5,
-        "마트/식료품": 3,
-        "주유": 3,
-        "기타": 2
-      },
-      "pointValueCpp": 0.6,
-      "sourceNote": "seed-2026-09-28: 80,000 points after $2,000 in 3 months, $0 annual fee; earn rates per official materials: up to 17x at IHG (5x card), 3x dining/gas/monthly bills, 2x other; unverified-2026-09-28",
+      "applyUrl": "https://creditcards.chase.com/travel-credit-cards/ihg-rewards-club/traveler",
+      "brand": "IHG",
+      "cardName": "IHG One Rewards Credit Card",
       "category": "hotel",
-      "isBusiness": false,
-      "signupBonus": {
-        "bonus": "80,000 points",
-        "spend": "$2,000 in 3 months",
-        "description": "Earn 80,000 points after you spend $2,000 in the first 3 months, plus 10,000 more when you add an authorized user. Card refreshed and renamed October 2026.",
-        "estimatedValueUsd": 480,
-        "note": "10,000 points require adding an authorized user"
+      "categoryMultipliers": {
+        "기타": 2,
+        "마트/식료품": 3,
+        "여행": 5,
+        "외식": 3,
+        "주유": 3
       },
+      "isBusiness": false,
+      "issuer": "Chase",
+      "pointValueCpp": 0.6,
       "previousSignupBonus": {
         "bonus": "120,000 points",
-        "spend": "$2,000 in 3 months",
         "description": "Earn 120,000 points after you spend $2,000 in the first 3 months. Card refreshed and renamed October 2026.",
-        "estimatedValueUsd": 720
+        "estimatedValueUsd": 720,
+        "spend": "$2,000 in 3 months"
       },
-      "brand": "IHG"
+      "rewardCurrency": "IHG One Rewards",
+      "signupBonus": {
+        "bonus": "80,000 points",
+        "description": "Earn 80,000 points after you spend $2,000 in the first 3 months, plus 10,000 more when you add an authorized user. Card refreshed and renamed October 2026.",
+        "estimatedValueUsd": 480,
+        "note": "10,000 points require adding an authorized user",
+        "spend": "$2,000 in 3 months"
+      },
+      "sourceNote": "seed-2026-09-28: 80,000 points after $2,000 in 3 months, $0 annual fee; earn rates per official materials: up to 17x at IHG (5x card), 3x dining/gas/monthly bills, 2x other; unverified-2026-09-28"
     },
     {
-      "issuer": "Chase",
-      "cardName": "IHG One Rewards Business Credit Card",
-      "applyUrl": "https://creditcards.chase.com/business-credit-cards/IHG/business-premier",
       "annualFee": 200,
-      "rewardCurrency": "IHG One Rewards",
-      "categoryMultipliers": {
-        "외식": 5,
-        "여행": 10,
-        "마트/식료품": 3,
-        "주유": 5,
-        "기타": 3
-      },
-      "pointValueCpp": 0.6,
-      "sourceNote": "seed-2026-09-28: 140,000 points after $4,000 in 3 months; up to 26x at IHG (10x card), 5x travel/dining/gas/select business, 3x other; automatic anniversary free night (up to 40,000 points); $99 fee per publicized materials, unverified-2026-09-28",
-      "category": "hotel",
-      "isBusiness": true,
-      "signupBonus": {
-        "bonus": "150,000 points",
-        "spend": "$4,000 in 3 months",
-        "note": "10,000 bonus points require adding an employee card in the first 3 months",
-        "description": "Earn 150,000 bonus points after you spend $4,000 in the first 3 months, plus 10,000 more when you add an employee card.",
-        "estimatedValueUsd": 900
-      },
-      "previousSignupBonus": {
-        "bonus": "190,000 points",
-        "spend": "$5,000 in 3 months",
-        "note": "10,000 bonus points require adding an employee card in the first 3 months; limited-time, ends 2026-11-18",
-        "description": "Earn 190,000 bonus points after you spend $5,000 in the first 3 months, plus 10,000 more when you add an employee card.",
-        "estimatedValueUsd": 1140
-      },
+      "applyUrl": "https://creditcards.chase.com/business-credit-cards/IHG/business-premier",
       "brand": "IHG",
+      "cardName": "IHG One Rewards Business Credit Card",
+      "category": "hotel",
+      "categoryMultipliers": {
+        "기타": 3,
+        "마트/식료품": 3,
+        "여행": 10,
+        "외식": 5,
+        "주유": 5
+      },
       "hotelFreeNight": {
         "maxValueUsd": 240,
         "nights": 1
-      }
+      },
+      "isBusiness": true,
+      "issuer": "Chase",
+      "pointValueCpp": 0.6,
+      "previousSignupBonus": {
+        "bonus": "190,000 points",
+        "description": "Earn 190,000 bonus points after you spend $5,000 in the first 3 months, plus 10,000 more when you add an employee card.",
+        "estimatedValueUsd": 1140,
+        "note": "10,000 bonus points require adding an employee card in the first 3 months; limited-time, ends 2026-11-18",
+        "spend": "$5,000 in 3 months"
+      },
+      "rewardCurrency": "IHG One Rewards",
+      "signupBonus": {
+        "bonus": "150,000 points",
+        "description": "Earn 150,000 bonus points after you spend $4,000 in the first 3 months, plus 10,000 more when you add an employee card.",
+        "estimatedValueUsd": 900,
+        "note": "10,000 bonus points require adding an employee card in the first 3 months",
+        "spend": "$4,000 in 3 months"
+      },
+      "sourceNote": "seed-2026-09-28: 140,000 points after $4,000 in 3 months; up to 26x at IHG (10x card), 5x travel/dining/gas/select business, 3x other; automatic anniversary free night (up to 40,000 points); $99 fee per publicized materials, unverified-2026-09-28"
     },
     {
-      "issuer": "Chase",
-      "cardName": "United Quest",
-      "applyUrl": "https://creditcards.chase.com/travel-credit-cards/united/united-quest",
+      "airlineBonusMiles": 70000,
       "annualFee": 350,
-      "rewardCurrency": "United MileagePlus",
-      "categoryMultipliers": {
-        "외식": 2,
-        "여행": 4,
-        "마트/식료품": 1,
-        "주유": 1,
-        "기타": 1
-      },
-      "pointValueCpp": 1.2,
-      "sourceNote": "seed-2026-09-28: annual fee raised to $350 (was $250); 4x United, 2x dining",
-      "category": "airline",
+      "applyUrl": "https://creditcards.chase.com/travel-credit-cards/united/united-quest",
       "brand": "United",
-      "isBusiness": false,
-      "signupBonus": {
-        "bonus": "up to 90,000 miles + 500 PQP",
-        "spend": "$4,000 in 3 months",
-        "description": "Earn 80,000 bonus miles after you spend $4,000 in the first 3 months, plus 500 PQP after your first purchase and 10,000 more miles when you add an authorized user (up to 90,000 miles)",
-        "estimatedValueUsd": 1080,
-        "note": "10,000 miles for adding an authorized user; limited-time elevated offer"
+      "cardName": "United Quest",
+      "category": "airline",
+      "categoryMultipliers": {
+        "기타": 1,
+        "마트/식료품": 1,
+        "여행": 4,
+        "외식": 2,
+        "주유": 1
       },
+      "isBusiness": false,
+      "issuer": "Chase",
+      "pointValueCpp": 1.2,
       "previousSignupBonus": {
         "bonus": "up to 70,000 miles + 500 PQP",
-        "spend": "$4,000 in 3 months",
         "description": "Earn 60,000 bonus miles + 500 PQP after you spend $4,000 in the first 3 months, plus 10,000 more miles when you add an authorized user (up to 70,000 miles)",
-        "estimatedValueUsd": 840
+        "estimatedValueUsd": 840,
+        "spend": "$4,000 in 3 months"
       },
-      "airlineBonusMiles": 70000
+      "rewardCurrency": "United MileagePlus",
+      "signupBonus": {
+        "bonus": "up to 90,000 miles + 500 PQP",
+        "description": "Earn 80,000 bonus miles after you spend $4,000 in the first 3 months, plus 500 PQP after your first purchase and 10,000 more miles when you add an authorized user (up to 90,000 miles)",
+        "estimatedValueUsd": 1080,
+        "note": "10,000 miles for adding an authorized user; limited-time elevated offer",
+        "spend": "$4,000 in 3 months"
+      },
+      "sourceNote": "seed-2026-09-28: annual fee raised to $350 (was $250); 4x United, 2x dining"
     },
     {
-      "issuer": "Chase",
-      "cardName": "United Club",
-      "applyUrl": "https://creditcards.chase.com/travel-credit-cards/united/united-club",
+      "airlineBonusMiles": 90000,
       "annualFee": 695,
-      "rewardCurrency": "United MileagePlus",
-      "categoryMultipliers": {
-        "외식": 2,
-        "여행": 5,
-        "마트/식료품": 1,
-        "주유": 1,
-        "기타": 1
-      },
-      "pointValueCpp": 1.2,
-      "sourceNote": "seed-2026-09-28: annual fee raised to $695 (was $525)",
-      "category": "airline",
+      "applyUrl": "https://creditcards.chase.com/travel-credit-cards/united/united-club",
       "brand": "United",
+      "cardName": "United Club",
+      "category": "airline",
+      "categoryMultipliers": {
+        "기타": 1,
+        "마트/식료품": 1,
+        "여행": 5,
+        "외식": 2,
+        "주유": 1
+      },
       "isBusiness": false,
+      "issuer": "Chase",
+      "loungeAccess": "United Club",
+      "pointValueCpp": 1.2,
+      "previousSignupBonus": {
+        "bonus": "up to 90,000 miles",
+        "description": "Earn 80,000 bonus miles after you spend $5,000 in the first 3 months, plus 10,000 more miles when you add an authorized user (up to 90,000 miles)",
+        "estimatedValueUsd": 1080,
+        "spend": "$5,000 in 3 months"
+      },
+      "rewardCurrency": "United MileagePlus",
       "signupBonus": {
         "bonus": "up to 100,000 miles",
-        "spend": "$5,000 in 3 months",
         "description": "Earn 90,000 bonus miles after you spend $5,000 in the first 3 months, plus 10,000 more miles when you add an authorized user (up to 100,000 miles)",
         "estimatedValueUsd": 1200,
-        "note": "10,000 miles for adding an authorized user; limited-time elevated offer"
+        "note": "10,000 miles for adding an authorized user; limited-time elevated offer",
+        "spend": "$5,000 in 3 months"
       },
-      "previousSignupBonus": {
-        "bonus": "up to 90,000 miles",
-        "spend": "$5,000 in 3 months",
-        "description": "Earn 80,000 bonus miles after you spend $5,000 in the first 3 months, plus 10,000 more miles when you add an authorized user (up to 90,000 miles)",
-        "estimatedValueUsd": 1080
-      },
-      "airlineBonusMiles": 90000,
-      "loungeAccess": "United Club"
+      "sourceNote": "seed-2026-09-28: annual fee raised to $695 (was $525)"
     },
     {
-      "issuer": "Chase",
-      "cardName": "United Business",
+      "airlineBonusMiles": 110000,
+      "annualFee": 150,
       "applyUrl": "https://creditcards.chase.com/business-credit-cards/united/united-business-card",
-      "annualFee": 150,
-      "rewardCurrency": "United MileagePlus",
-      "categoryMultipliers": {
-        "외식": 2,
-        "여행": 5,
-        "마트/식료품": 1,
-        "주유": 2,
-        "기타": 1
-      },
-      "pointValueCpp": 1.2,
-      "sourceNote": "seed-2026-09-28: 100,000 miles + 2,000 PQP base; +10,000 with employee card; offer ends soon, no fixed date",
-      "category": "airline",
       "brand": "United",
-      "isBusiness": true,
-      "signupBonus": {
-        "bonus": "up to 100,000 miles + 2,000 PQP",
-        "spend": "$5,000 in 3 months",
-        "description": "Earn 90,000 bonus miles + 2,000 PQP after you spend $5,000 in the first 3 months, plus 10,000 more miles when you add an authorized user (up to 100,000 miles)",
-        "estimatedValueUsd": 1200,
-        "note": "10,000 miles after adding an employee card (no purchase requirement shown on Chase page)"
+      "cardName": "United Business",
+      "category": "airline",
+      "categoryMultipliers": {
+        "기타": 1,
+        "마트/식료품": 1,
+        "여행": 5,
+        "외식": 2,
+        "주유": 2
       },
+      "isBusiness": true,
+      "issuer": "Chase",
+      "pointValueCpp": 1.2,
       "previousSignupBonus": {
         "bonus": "up to 100,000 miles + 2,000 PQP",
-        "spend": "$5,000 in 3 months",
         "description": "Earn 90,000 bonus miles + 2,000 PQP after you spend $5,000 in the first 3 months, plus 10,000 more miles when you add an authorized user (up to 100,000 miles)",
         "estimatedValueUsd": 1200,
-        "note": "10,000 miles require an authorized-user purchase"
+        "note": "10,000 miles require an authorized-user purchase",
+        "spend": "$5,000 in 3 months"
       },
-      "airlineBonusMiles": 110000
+      "rewardCurrency": "United MileagePlus",
+      "signupBonus": {
+        "bonus": "up to 100,000 miles + 2,000 PQP",
+        "description": "Earn 90,000 bonus miles + 2,000 PQP after you spend $5,000 in the first 3 months, plus 10,000 more miles when you add an authorized user (up to 100,000 miles)",
+        "estimatedValueUsd": 1200,
+        "note": "10,000 miles after adding an employee card (no purchase requirement shown on Chase page)",
+        "spend": "$5,000 in 3 months"
+      },
+      "sourceNote": "seed-2026-09-28: 100,000 miles + 2,000 PQP base; +10,000 with employee card; offer ends soon, no fixed date"
     },
     {
-      "issuer": "American Express",
-      "cardName": "Delta SkyMiles Gold",
-      "applyUrl": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/",
+      "airlineBonusMiles": 80000,
       "annualFee": 150,
-      "rewardCurrency": "Delta SkyMiles",
-      "categoryMultipliers": {
-        "외식": 2,
-        "여행": 2,
-        "마트/식료품": 2,
-        "주유": 1,
-        "기타": 1
-      },
-      "pointValueCpp": 1.2,
-      "sourceNote": "seed-2026-09-28: official Amex page verified",
-      "category": "airline",
+      "applyUrl": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-gold-american-express-card/",
       "brand": "Delta",
-      "isBusiness": false,
-      "signupBonus": {
-        "bonus": "up to 80,000 miles",
-        "spend": "$2,000 in 6 months",
-        "description": "Earn up to 80,000 bonus miles after you spend $2,000 in purchases in the first 6 months",
-        "estimatedValueUsd": 960
+      "cardName": "Delta SkyMiles Gold",
+      "category": "airline",
+      "categoryMultipliers": {
+        "기타": 1,
+        "마트/식료품": 2,
+        "여행": 2,
+        "외식": 2,
+        "주유": 1
       },
+      "isBusiness": false,
+      "issuer": "American Express",
+      "pointValueCpp": 1.2,
       "previousSignupBonus": {
         "bonus": "up to 80,000 miles + $250 statement credit",
-        "spend": "$3,000 in 6 months",
         "description": "Earn up to 80,000 bonus miles plus a $250 statement credit after you spend $3,000 in the first 6 months [limited-time, ends Nov 4, 2026]",
         "estimatedValueUsd": 960,
-        "note": "limited-time, ends Nov 4, 2026"
+        "note": "limited-time, ends Nov 4, 2026",
+        "spend": "$3,000 in 6 months"
       },
-      "airlineBonusMiles": 80000
+      "rewardCurrency": "Delta SkyMiles",
+      "signupBonus": {
+        "bonus": "up to 80,000 miles",
+        "description": "Earn up to 80,000 bonus miles after you spend $2,000 in purchases in the first 6 months",
+        "estimatedValueUsd": 960,
+        "spend": "$2,000 in 6 months"
+      },
+      "sourceNote": "seed-2026-09-28: official Amex page verified"
     },
     {
-      "issuer": "American Express",
-      "cardName": "Delta SkyMiles Platinum",
-      "applyUrl": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-platinum-american-express-card/",
+      "airlineBonusMiles": 90000,
       "annualFee": 350,
-      "rewardCurrency": "Delta SkyMiles",
-      "categoryMultipliers": {
-        "외식": 2,
-        "여행": 3,
-        "마트/식료품": 2,
-        "주유": 1,
-        "기타": 1
-      },
-      "pointValueCpp": 1.2,
-      "sourceNote": "seed-2026-09-28: official Amex page verified",
-      "category": "airline",
+      "applyUrl": "https://www.americanexpress.com/us/credit-cards/card/delta-skymiles-platinum-american-express-card/",
       "brand": "Delta",
-      "isBusiness": false,
-      "signupBonus": {
-        "bonus": "up to 90,000 miles",
-        "spend": "$3,000 in 6 months",
-        "description": "Earn up to 90,000 bonus miles after you spend $3,000 in purchases in the first 6 months",
-        "estimatedValueUsd": 1080
+      "cardName": "Delta SkyMiles Platinum",
+      "category": "airline",
+      "categoryMultipliers": {
+        "기타": 1,
+        "마트/식료품": 2,
+        "여행": 3,
+        "외식": 2,
+        "주유": 1
       },
+      "isBusiness": false,
+      "issuer": "American Express",
+      "pointValueCpp": 1.2,
       "previousSignupBonus": {
         "bonus": "up to 90,000 miles + $300 statement credit",
-        "spend": "$4,000 in 6 months",
         "description": "Earn up to 90,000 bonus miles plus a $300 statement credit after you spend $4,000 in the first 6 months [limited-time, ends Nov 4, 2026]",
         "estimatedValueUsd": 1080,
-        "note": "limited-time, ends Nov 4, 2026"
+        "note": "limited-time, ends Nov 4, 2026",
+        "spend": "$4,000 in 6 months"
       },
-      "airlineBonusMiles": 90000
+      "rewardCurrency": "Delta SkyMiles",
+      "signupBonus": {
+        "bonus": "up to 90,000 miles",
+        "description": "Earn up to 90,000 bonus miles after you spend $3,000 in purchases in the first 6 months",
+        "estimatedValueUsd": 1080,
+        "spend": "$3,000 in 6 months"
+      },
+      "sourceNote": "seed-2026-09-28: official Amex page verified"
     },
     {
-      "issuer": "American Express",
-      "cardName": "Delta SkyMiles Gold Business",
-      "applyUrl": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-gold/",
+      "airlineBonusMiles": 85000,
       "annualFee": 150,
-      "rewardCurrency": "Delta SkyMiles",
-      "categoryMultipliers": {
-        "외식": 2,
-        "여행": 2,
-        "마트/식료품": 1,
-        "주유": 1,
-        "기타": 1
-      },
-      "pointValueCpp": 1.2,
-      "sourceNote": "seed-2026-09-28: unverified-2026-09-28",
-      "category": "airline",
+      "applyUrl": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-gold/",
       "brand": "Delta",
-      "isBusiness": true,
-      "signupBonus": {
-        "bonus": "up to 85,000 miles",
-        "spend": "$6,000 in 6 months",
-        "note": "offer varies by applicant",
-        "description": "Earn as high as 85,000 bonus miles after you spend $6,000 in purchases in the first 6 months (offers vary by applicant)",
-        "estimatedValueUsd": 1020
+      "cardName": "Delta SkyMiles Gold Business",
+      "category": "airline",
+      "categoryMultipliers": {
+        "기타": 1,
+        "마트/식료품": 1,
+        "여행": 2,
+        "외식": 2,
+        "주유": 1
       },
+      "isBusiness": true,
+      "issuer": "American Express",
+      "pointValueCpp": 1.2,
       "previousSignupBonus": {
         "bonus": "85,000 miles",
-        "spend": "$6,000 in 6 months",
         "description": "Earn 85,000 bonus miles after you spend $6,000 in purchases in the first 6 months",
-        "estimatedValueUsd": 1020
+        "estimatedValueUsd": 1020,
+        "spend": "$6,000 in 6 months"
       },
-      "airlineBonusMiles": 85000
+      "rewardCurrency": "Delta SkyMiles",
+      "signupBonus": {
+        "bonus": "up to 85,000 miles",
+        "description": "Earn as high as 85,000 bonus miles after you spend $6,000 in purchases in the first 6 months (offers vary by applicant)",
+        "estimatedValueUsd": 1020,
+        "note": "offer varies by applicant",
+        "spend": "$6,000 in 6 months"
+      },
+      "sourceNote": "seed-2026-09-28: unverified-2026-09-28"
     },
     {
-      "issuer": "American Express",
-      "cardName": "Delta SkyMiles Platinum Business",
-      "applyUrl": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-platinum/",
+      "airlineBonusMiles": 100000,
       "annualFee": 350,
-      "rewardCurrency": "Delta SkyMiles",
-      "categoryMultipliers": {
-        "외식": 1,
-        "여행": 3,
-        "마트/식료품": 1,
-        "주유": 1,
-        "기타": 1
-      },
-      "pointValueCpp": 1.2,
-      "sourceNote": "seed-2026-09-28: unverified-2026-09-28",
-      "category": "airline",
+      "applyUrl": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-platinum/",
       "brand": "Delta",
+      "cardName": "Delta SkyMiles Platinum Business",
+      "category": "airline",
+      "categoryMultipliers": {
+        "기타": 1,
+        "마트/식료품": 1,
+        "여행": 3,
+        "외식": 1,
+        "주유": 1
+      },
       "isBusiness": true,
+      "issuer": "American Express",
+      "pointValueCpp": 1.2,
+      "previousSignupBonus": {
+        "bonus": "100,000 miles",
+        "description": "Earn 100,000 bonus miles after you spend $10,000 in purchases in the first 6 months",
+        "estimatedValueUsd": 1200,
+        "spend": "$10,000 in 6 months"
+      },
+      "rewardCurrency": "Delta SkyMiles",
       "signupBonus": {
         "bonus": "up to 100,000 miles",
-        "spend": "$10,000 in 6 months",
-        "note": "offer varies by applicant",
         "description": "Earn as high as 100,000 bonus miles after you spend $10,000 in purchases in the first 6 months (offers vary by applicant)",
-        "estimatedValueUsd": 1200
+        "estimatedValueUsd": 1200,
+        "note": "offer varies by applicant",
+        "spend": "$10,000 in 6 months"
       },
-      "previousSignupBonus": {
-        "bonus": "100,000 miles",
-        "spend": "$10,000 in 6 months",
-        "description": "Earn 100,000 bonus miles after you spend $10,000 in purchases in the first 6 months",
-        "estimatedValueUsd": 1200
-      },
-      "airlineBonusMiles": 100000
+      "sourceNote": "seed-2026-09-28: unverified-2026-09-28"
     },
     {
-      "issuer": "American Express",
-      "cardName": "Delta SkyMiles Reserve Business",
-      "applyUrl": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-reserve/",
+      "airlineBonusMiles": 125000,
       "annualFee": 650,
-      "rewardCurrency": "Delta SkyMiles",
-      "categoryMultipliers": {
-        "외식": 1,
-        "여행": 3,
-        "마트/식료품": 1,
-        "주유": 1,
-        "기타": 1
-      },
-      "pointValueCpp": 1.2,
-      "sourceNote": "seed-2026-09-28: unverified-2026-09-28",
-      "category": "airline",
+      "applyUrl": "https://www.americanexpress.com/en-us/business/credit-cards/delta-skymiles-reserve/",
       "brand": "Delta",
-      "isBusiness": true,
-      "signupBonus": {
-        "bonus": "up to 125,000 miles",
-        "spend": "$15,000 in 6 months",
-        "note": "offer varies by applicant",
-        "description": "Earn as high as 125,000 bonus miles after you spend $15,000 in purchases in the first 6 months (offers vary by applicant)",
-        "estimatedValueUsd": 1500
+      "cardName": "Delta SkyMiles Reserve Business",
+      "category": "airline",
+      "categoryMultipliers": {
+        "기타": 1,
+        "마트/식료품": 1,
+        "여행": 3,
+        "외식": 1,
+        "주유": 1
       },
+      "isBusiness": true,
+      "issuer": "American Express",
+      "loungeAccess": "Delta Sky Club, Centurion",
+      "pointValueCpp": 1.2,
       "previousSignupBonus": {
         "bonus": "125,000 miles",
-        "spend": "$15,000 in 6 months",
         "description": "Earn 125,000 bonus miles after you spend $15,000 in purchases in the first 6 months",
-        "estimatedValueUsd": 1500
+        "estimatedValueUsd": 1500,
+        "spend": "$15,000 in 6 months"
       },
-      "airlineBonusMiles": 125000,
-      "loungeAccess": "Delta Sky Club, Centurion"
+      "rewardCurrency": "Delta SkyMiles",
+      "signupBonus": {
+        "bonus": "up to 125,000 miles",
+        "description": "Earn as high as 125,000 bonus miles after you spend $15,000 in purchases in the first 6 months (offers vary by applicant)",
+        "estimatedValueUsd": 1500,
+        "note": "offer varies by applicant",
+        "spend": "$15,000 in 6 months"
+      },
+      "sourceNote": "seed-2026-09-28: unverified-2026-09-28"
     },
     {
-      "issuer": "Citi",
-      "cardName": "AAdvantage Platinum Select",
-      "applyUrl": "https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard",
+      "airlineBonusMiles": 50000,
       "annualFee": 99,
-      "rewardCurrency": "American AAdvantage",
-      "categoryMultipliers": {
-        "외식": 2,
-        "여행": 2,
-        "마트/식료품": 1,
-        "주유": 2,
-        "기타": 1
-      },
-      "pointValueCpp": 1.7,
-      "sourceNote": "seed-2026-09-28: standard public offer; an 80,000-mile limited offer ($3,500/4mo) was also reported Sep 2026",
-      "category": "airline",
+      "applyUrl": "https://www.citi.com/credit-cards/citi-aadvantage-platinum-select-world-elite-mastercard",
       "brand": "American",
-      "isBusiness": false,
-      "signupBonus": {
-        "bonus": "80,000 miles",
-        "spend": "$3,500 in 4 months",
-        "note": "limited-time offer; annual fee rises to $150 effective 2027-01-24",
-        "description": "Earn 80,000 AAdvantage bonus miles after $3,500 in purchases within the first 4 months of account opening (limited-time offer)",
-        "estimatedValueUsd": 1360
+      "cardName": "AAdvantage Platinum Select",
+      "category": "airline",
+      "categoryMultipliers": {
+        "기타": 1,
+        "마트/식료품": 1,
+        "여행": 2,
+        "외식": 2,
+        "주유": 2
       },
+      "isBusiness": false,
+      "issuer": "Citi",
+      "pointValueCpp": 1.7,
       "previousSignupBonus": {
         "bonus": "50,000 miles",
-        "spend": "$2,500 in 3 months",
         "description": "Earn 50,000 AAdvantage miles after you spend $2,500 in the first 3 months",
-        "estimatedValueUsd": 850
+        "estimatedValueUsd": 850,
+        "spend": "$2,500 in 3 months"
       },
-      "airlineBonusMiles": 50000
+      "rewardCurrency": "American AAdvantage",
+      "signupBonus": {
+        "bonus": "80,000 miles",
+        "description": "Earn 80,000 AAdvantage bonus miles after $3,500 in purchases within the first 4 months of account opening (limited-time offer)",
+        "estimatedValueUsd": 1360,
+        "note": "limited-time offer; annual fee rises to $150 effective 2027-01-24",
+        "spend": "$3,500 in 4 months"
+      },
+      "sourceNote": "seed-2026-09-28: standard public offer; an 80,000-mile limited offer ($3,500/4mo) was also reported Sep 2026"
     },
     {
-      "issuer": "Citi",
-      "cardName": "AAdvantage Business",
-      "applyUrl": "https://www.citi.com/credit-cards/view-all-credit-cards",
+      "airlineBonusMiles": 65000,
       "annualFee": 99,
-      "rewardCurrency": "American AAdvantage",
-      "categoryMultipliers": {
-        "외식": 1,
-        "여행": 2,
-        "마트/식료품": 1,
-        "주유": 2,
-        "기타": 1
-      },
-      "pointValueCpp": 1.7,
-      "sourceNote": "seed-2026-09-28: $0 intro annual fee first year",
-      "category": "airline",
+      "applyUrl": "https://www.citi.com/credit-cards/view-all-credit-cards",
       "brand": "American",
-      "isBusiness": true,
-      "signupBonus": {
-        "bonus": "75,000 miles",
-        "spend": "$5,000 in 5 months",
-        "description": "Earn 75,000 AAdvantage miles after you spend $5,000 in the first 5 months (limited-time offer; no published end date)",
-        "estimatedValueUsd": 1275,
-        "note": "limited-time offer; first-year annual fee waived; fee rises to $150 effective 2027-01-24; standard page may still show 65,000 (direct-link LTO)"
+      "cardName": "AAdvantage Business",
+      "category": "airline",
+      "categoryMultipliers": {
+        "기타": 1,
+        "마트/식료품": 1,
+        "여행": 2,
+        "외식": 1,
+        "주유": 2
       },
+      "isBusiness": true,
+      "issuer": "Citi",
+      "pointValueCpp": 1.7,
       "previousSignupBonus": {
         "bonus": "65,000 miles",
-        "spend": "$4,000 in 4 months",
         "description": "Earn 65,000 AAdvantage miles after you spend $4,000 in the first 4 months",
-        "estimatedValueUsd": 1110
+        "estimatedValueUsd": 1110,
+        "spend": "$4,000 in 4 months"
       },
-      "airlineBonusMiles": 65000
+      "rewardCurrency": "American AAdvantage",
+      "signupBonus": {
+        "bonus": "75,000 miles",
+        "description": "Earn 75,000 AAdvantage miles after you spend $5,000 in the first 5 months (limited-time offer; no published end date)",
+        "estimatedValueUsd": 1275,
+        "note": "limited-time offer; first-year annual fee waived; fee rises to $150 effective 2027-01-24",
+        "spend": "$5,000 in 5 months"
+      },
+      "sourceNote": "seed-2026-09-28: $0 intro annual fee first year"
     },
     {
-      "issuer": "Chase",
-      "cardName": "Southwest Rapid Rewards Plus",
-      "applyUrl": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
+      "airlineBonusMiles": 50000,
       "annualFee": 99,
-      "rewardCurrency": "Southwest Rapid Rewards",
-      "categoryMultipliers": {
-        "외식": 1,
-        "여행": 2,
-        "마트/식료품": 2,
-        "주유": 2,
-        "기타": 1
-      },
-      "pointValueCpp": 1.3,
-      "sourceNote": "seed-2026-09-28: annual fee raised to $99 (was $69)",
-      "category": "airline",
+      "applyUrl": "https://creditcards.chase.com/travel-credit-cards/southwest/plus",
       "brand": "Southwest",
+      "cardName": "Southwest Rapid Rewards Plus",
+      "category": "airline",
+      "categoryMultipliers": {
+        "기타": 1,
+        "마트/식료품": 2,
+        "여행": 2,
+        "외식": 1,
+        "주유": 2
+      },
       "isBusiness": false,
-      "signupBonus": {
+      "issuer": "Chase",
+      "pointValueCpp": 1.3,
+      "previousSignupBonus": {
         "bonus": "80,000 points",
-        "spend": "$1,000 in 3 months",
         "description": "Earn 80,000 bonus points after you spend $1,000 in the first 3 months",
         "estimatedValueUsd": 1040,
-        "note": "Limited-time offer (still live 2026-12-17; no end date shown on Chase page); bonus counts toward Companion Pass (valid through 12/31/2027)"
+        "note": "Limited-time offer (still live 2026-12-17; no end date shown on Chase page); bonus counts toward Companion Pass (valid through 12/31/2027)",
+        "spend": "$1,000 in 3 months"
       },
-      "previousSignupBonus": {
+      "rewardCurrency": "Southwest Rapid Rewards",
+      "signupBonus": {
         "bonus": "50,000 points",
-        "spend": "$1,000 in 3 months",
         "description": "Earn 50,000 bonus points after you spend $1,000 in the first 3 months",
-        "estimatedValueUsd": 650
+        "estimatedValueUsd": 650,
+        "note": "bonus does not count toward Companion Pass or status tier",
+        "spend": "$1,000 in 3 months"
       },
-      "airlineBonusMiles": 50000
+      "sourceNote": "seed-2026-09-28: annual fee raised to $99 (was $69)"
     },
     {
-      "issuer": "Chase",
-      "cardName": "Southwest Rapid Rewards Premier",
-      "applyUrl": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
+      "airlineBonusMiles": 55000,
       "annualFee": 149,
-      "rewardCurrency": "Southwest Rapid Rewards",
-      "categoryMultipliers": {
-        "외식": 2,
-        "여행": 3,
-        "마트/식료품": 2,
-        "주유": 1,
-        "기타": 1
-      },
-      "pointValueCpp": 1.3,
-      "sourceNote": "seed-2026-09-28: unverified-2026-09-28",
-      "category": "airline",
+      "applyUrl": "https://creditcards.chase.com/travel-credit-cards/southwest/premier",
       "brand": "Southwest",
+      "cardName": "Southwest Rapid Rewards Premier",
+      "category": "airline",
+      "categoryMultipliers": {
+        "기타": 1,
+        "마트/식료품": 2,
+        "여행": 3,
+        "외식": 2,
+        "주유": 1
+      },
       "isBusiness": false,
-      "signupBonus": {
+      "issuer": "Chase",
+      "pointValueCpp": 1.3,
+      "previousSignupBonus": {
         "bonus": "85,000 points",
-        "spend": "$2,000 in 3 months",
         "description": "Earn 85,000 bonus points after you spend $2,000 in the first 3 months",
         "estimatedValueUsd": 1105,
-        "note": "Limited-time offer (still live 2026-12-16; no end date shown on Chase page); bonus counts toward Companion Pass (valid through 12/31/2027)"
+        "note": "Limited-time offer (still live 2026-12-16; no end date shown on Chase page); bonus counts toward Companion Pass (valid through 12/31/2027)",
+        "spend": "$2,000 in 3 months"
       },
-      "previousSignupBonus": {
+      "rewardCurrency": "Southwest Rapid Rewards",
+      "signupBonus": {
         "bonus": "55,000 points",
-        "spend": "$1,500 in 3 months",
         "description": "Earn 55,000 bonus points after you spend $1,500 in the first 3 months",
-        "estimatedValueUsd": 720
+        "estimatedValueUsd": 715,
+        "note": "bonus does not count toward Companion Pass or status tier",
+        "spend": "$1,500 in 3 months"
       },
-      "airlineBonusMiles": 55000
+      "sourceNote": "seed-2026-09-28: unverified-2026-09-28"
     },
     {
-      "issuer": "Chase",
-      "cardName": "Southwest Rapid Rewards Priority",
-      "applyUrl": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
+      "airlineBonusMiles": 60000,
       "annualFee": 229,
-      "rewardCurrency": "Southwest Rapid Rewards",
-      "categoryMultipliers": {
-        "외식": 2,
-        "여행": 4,
-        "마트/식료품": 1,
-        "주유": 2,
-        "기타": 1
-      },
-      "pointValueCpp": 1.3,
-      "sourceNote": "seed-2026-09-28: annual fee raised to $229 (was $149)",
-      "category": "airline",
+      "applyUrl": "https://creditcards.chase.com/travel-credit-cards/southwest/priority",
       "brand": "Southwest",
+      "cardName": "Southwest Rapid Rewards Priority",
+      "category": "airline",
+      "categoryMultipliers": {
+        "기타": 1,
+        "마트/식료품": 1,
+        "여행": 4,
+        "외식": 2,
+        "주유": 2
+      },
       "isBusiness": false,
-      "signupBonus": {
+      "issuer": "Chase",
+      "pointValueCpp": 1.3,
+      "previousSignupBonus": {
         "bonus": "90,000 points",
-        "spend": "$3,000 in 3 months",
         "description": "Earn 90,000 bonus points after you spend $3,000 in the first 3 months",
         "estimatedValueUsd": 1170,
-        "note": "Limited-time offer (still live 2026-12-17; no end date shown on Chase page); bonus counts toward Companion Pass (valid through 12/31/2027)"
+        "note": "Limited-time offer (still live 2026-12-17; no end date shown on Chase page); bonus counts toward Companion Pass (valid through 12/31/2027)",
+        "spend": "$3,000 in 3 months"
       },
-      "previousSignupBonus": {
+      "rewardCurrency": "Southwest Rapid Rewards",
+      "signupBonus": {
         "bonus": "60,000 points",
-        "spend": "$2,000 in 3 months",
         "description": "Earn 60,000 bonus points after you spend $2,000 in the first 3 months",
-        "estimatedValueUsd": 780
+        "estimatedValueUsd": 780,
+        "note": "bonus does not count toward Companion Pass or status tier",
+        "spend": "$2,000 in 3 months"
       },
-      "airlineBonusMiles": 60000
+      "sourceNote": "seed-2026-09-28: annual fee raised to $229 (was $149)"
     },
     {
-      "issuer": "Chase",
-      "cardName": "Southwest Rapid Rewards Performance Business",
-      "applyUrl": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
+      "airlineBonusMiles": 80000,
       "annualFee": 299,
-      "rewardCurrency": "Southwest Rapid Rewards",
-      "categoryMultipliers": {
-        "외식": 2,
-        "여행": 4,
-        "마트/식료품": 1,
-        "주유": 2,
-        "기타": 1
-      },
-      "pointValueCpp": 1.3,
-      "sourceNote": "seed-2026-09-28: annual fee raised to $299 (was $199)",
-      "category": "airline",
+      "applyUrl": "https://creditcards.chase.com/business-credit-cards/southwest/performance-business",
       "brand": "Southwest",
+      "cardName": "Southwest Rapid Rewards Performance Business",
+      "category": "airline",
+      "categoryMultipliers": {
+        "기타": 1,
+        "마트/식료품": 1,
+        "여행": 4,
+        "외식": 2,
+        "주유": 2
+      },
       "isBusiness": true,
+      "issuer": "Chase",
+      "pointValueCpp": 1.3,
+      "previousSignupBonus": null,
+      "rewardCurrency": "Southwest Rapid Rewards",
       "signupBonus": {
         "bonus": "80,000 points",
-        "spend": "$5,000 in 3 months",
         "description": "Earn 80,000 bonus points after you spend $5,000 in the first 3 months",
-        "estimatedValueUsd": 1040
+        "estimatedValueUsd": 1040,
+        "spend": "$5,000 in 3 months"
       },
-      "previousSignupBonus": null,
-      "airlineBonusMiles": 80000
+      "sourceNote": "seed-2026-09-28: annual fee raised to $299 (was $199)"
     },
     {
-      "issuer": "Chase",
-      "cardName": "Chase Ink Business Preferred",
-      "applyUrl": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
       "annualFee": 95,
-      "rewardCurrency": "Ultimate Rewards",
-      "categoryMultipliers": {
-        "외식": 1,
-        "여행": 3,
-        "마트/식료품": 1,
-        "주유": 1,
-        "기타": 1
-      },
-      "pointValueCpp": 2.05,
-      "sourceNote": "seed-2026-09-28",
+      "applyUrl": "https://creditcards.chase.com/business-credit-cards/ink/business-preferred",
+      "cardName": "Chase Ink Business Preferred",
       "category": "general",
+      "categoryMultipliers": {
+        "기타": 1,
+        "마트/식료품": 1,
+        "여행": 3,
+        "외식": 1,
+        "주유": 1
+      },
       "isBusiness": true,
+      "issuer": "Chase",
+      "pointValueCpp": 2.05,
+      "previousSignupBonus": null,
+      "rewardCurrency": "Ultimate Rewards",
       "signupBonus": {
         "bonus": "100,000 points",
-        "spend": "$8,000 in first 3 months",
         "description": "Earn 100,000 Ultimate Rewards points after spending $8,000 in the first 3 months. 3X points on travel, shipping, online advertising, and internet/cable/phone (first $150,000/yr combined); 1X on all other purchases.",
-        "estimatedValueUsd": 2050
+        "estimatedValueUsd": 2050,
+        "spend": "$8,000 in first 3 months"
       },
-      "previousSignupBonus": null
+      "sourceNote": "seed-2026-09-28"
     },
     {
-      "issuer": "Chase",
-      "cardName": "Chase Ink Business Cash",
+      "annualFee": 0,
       "applyUrl": "https://creditcards.chase.com/business-credit-cards/ink/cash",
-      "annualFee": 0,
-      "rewardCurrency": "Cashback",
+      "cardName": "Chase Ink Business Cash",
+      "category": "general",
       "categoryMultipliers": {
-        "외식": 2,
-        "여행": 1,
+        "기타": 1,
         "마트/식료품": 1,
-        "주유": 2,
-        "기타": 1
-      },
-      "pointValueCpp": 1.0,
-      "sourceNote": "seed-2026-09-28",
-      "category": "general",
-      "isBusiness": true,
-      "signupBonus": {
-        "bonus": "$750 cash back",
-        "spend": "$6,000 in first 3 months",
-        "description": "Earn $750 cash back after spending $6,000 in the first 3 months. 5% cash back on office supplies and internet/cable/phone (first $25,000/yr); 2% on dining and gas (first $25,000/yr); 1% on all other purchases.",
-        "estimatedValueUsd": 750
-      },
-      "previousSignupBonus": null
-    },
-    {
-      "issuer": "Chase",
-      "cardName": "Chase Ink Business Unlimited",
-      "applyUrl": "https://creditcards.chase.com/business-credit-cards/ink/unlimited",
-      "annualFee": 0,
-      "rewardCurrency": "Cashback",
-      "categoryMultipliers": {
-        "외식": 1.5,
-        "여행": 1.5,
-        "마트/식료품": 1.5,
-        "주유": 1.5,
-        "기타": 1.5
-      },
-      "pointValueCpp": 1.0,
-      "sourceNote": "seed-2026-09-28",
-      "category": "general",
-      "isBusiness": true,
-      "signupBonus": {
-        "bonus": "$750 cash back",
-        "spend": "$6,000 in first 3 months",
-        "description": "Earn $750 cash back after spending $6,000 in the first 3 months. Unlimited 1.5% cash back on every purchase.",
-        "estimatedValueUsd": 750
-      },
-      "previousSignupBonus": null
-    },
-    {
-      "issuer": "American Express",
-      "cardName": "American Express Blue Business Plus",
-      "applyUrl": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex/45094/",
-      "annualFee": 0,
-      "rewardCurrency": "Membership Rewards",
-      "categoryMultipliers": {
+        "여행": 1,
         "외식": 2,
-        "여행": 2,
-        "마트/식료품": 2,
-        "주유": 2,
-        "기타": 2
+        "주유": 2
       },
-      "pointValueCpp": 2.0,
-      "sourceNote": "seed-2026-09-28",
-      "category": "general",
       "isBusiness": true,
+      "issuer": "Chase",
+      "pointValueCpp": 1.0,
+      "previousSignupBonus": null,
+      "rewardCurrency": "Cashback",
       "signupBonus": {
-        "bonus": "up to 50,000 points",
-        "spend": "$5,000 in first 3 months",
-        "note": "offer varies by applicant; \"as high as\" masked headline, limited-time status unconfirmed",
-        "description": "Earn as high as 50,000 Membership Rewards points after you spend $5,000 in eligible purchases in the first 3 months of Card Membership (welcome offers vary and you may not be eligible for an offer)",
-        "estimatedValueUsd": 1000
+        "bonus": "$750 cash back",
+        "description": "Earn $750 cash back after spending $6,000 in the first 3 months. 5% cash back on office supplies and internet/cable/phone (first $25,000/yr); 2% on dining and gas (first $25,000/yr); 1% on all other purchases.",
+        "estimatedValueUsd": 750,
+        "spend": "$6,000 in first 3 months"
       },
+      "sourceNote": "seed-2026-09-28"
+    },
+    {
+      "annualFee": 0,
+      "applyUrl": "https://creditcards.chase.com/business-credit-cards/ink/unlimited",
+      "cardName": "Chase Ink Business Unlimited",
+      "category": "general",
+      "categoryMultipliers": {
+        "기타": 1.5,
+        "마트/식료품": 1.5,
+        "여행": 1.5,
+        "외식": 1.5,
+        "주유": 1.5
+      },
+      "isBusiness": true,
+      "issuer": "Chase",
+      "pointValueCpp": 1.0,
+      "previousSignupBonus": null,
+      "rewardCurrency": "Cashback",
+      "signupBonus": {
+        "bonus": "$750 cash back",
+        "description": "Earn $750 cash back after spending $6,000 in the first 3 months. Unlimited 1.5% cash back on every purchase.",
+        "estimatedValueUsd": 750,
+        "spend": "$6,000 in first 3 months"
+      },
+      "sourceNote": "seed-2026-09-28"
+    },
+    {
+      "annualFee": 0,
+      "applyUrl": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-blue-business-plus-credit-card-amex/45094/",
+      "cardName": "American Express Blue Business Plus",
+      "category": "general",
+      "categoryMultipliers": {
+        "기타": 2,
+        "마트/식료품": 2,
+        "여행": 2,
+        "외식": 2,
+        "주유": 2
+      },
+      "isBusiness": true,
+      "issuer": "American Express",
+      "pointValueCpp": 2.0,
       "previousSignupBonus": {
         "bonus": "15,000 points",
-        "spend": "$3,000 in first 3 months",
         "description": "Earn 15,000 Membership Rewards points after spending $3,000 in the first 3 months. 2X points on all eligible purchases on the first $50,000 per year, 1X thereafter.",
-        "estimatedValueUsd": 300
-      }
+        "estimatedValueUsd": 300,
+        "spend": "$3,000 in first 3 months"
+      },
+      "rewardCurrency": "Membership Rewards",
+      "signupBonus": {
+        "bonus": "up to 50,000 points",
+        "description": "Earn as high as 50,000 Membership Rewards points after you spend $5,000 in eligible purchases in the first 3 months of Card Membership (welcome offers vary and you may not be eligible for an offer)",
+        "estimatedValueUsd": 1000,
+        "note": "offer varies by applicant; \"as high as\" masked headline, limited-time status unconfirmed",
+        "spend": "$5,000 in first 3 months"
+      },
+      "sourceNote": "seed-2026-09-28"
     },
     {
-      "issuer": "American Express",
-      "cardName": "American Express Business Gold",
-      "applyUrl": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
       "annualFee": 375,
-      "rewardCurrency": "Membership Rewards",
-      "categoryMultipliers": {
-        "외식": 4,
-        "여행": 3,
-        "마트/식료품": 1,
-        "주유": 4,
-        "기타": 1
-      },
-      "pointValueCpp": 2.0,
-      "sourceNote": "seed-2026-09-28: annual fee $375 not displayed on campaign page viewed; fee unverified-2026-09-28",
+      "applyUrl": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-gold-card-amex/",
+      "cardName": "American Express Business Gold",
       "category": "general",
-      "isBusiness": true,
-      "signupBonus": {
-        "bonus": "up to 200,000 points",
-        "spend": "$15,000 in first 3 months",
-        "description": "Earn up to 200,000 Membership Rewards points after you spend $15,000 in eligible purchases in your first 3 months of Card Membership (welcome offers vary and you may not be eligible for an offer). 4X on the top 2 spending categories each billing cycle (first $150,000/yr combined); 3X on flights and prepaid hotels booked via AmexTravel; 1X on all other purchases.",
-        "estimatedValueUsd": 4000,
-        "note": "welcome offers vary and you may not be eligible for an offer"
+      "categoryMultipliers": {
+        "기타": 1,
+        "마트/식료품": 1,
+        "여행": 3,
+        "외식": 4,
+        "주유": 4
       },
+      "isBusiness": true,
+      "issuer": "American Express",
+      "pointValueCpp": 2.0,
       "previousSignupBonus": {
         "bonus": "175,000 points",
-        "spend": "$15,000 in first 3 months",
         "description": "Earn 175,000 Membership Rewards points after you spend $15,000 in eligible purchases in your first 3 months of Card Membership. 4X on the top 2 spending categories each billing cycle (first $150,000/yr combined); 3X on flights and prepaid hotels booked via AmexTravel; 1X on all other purchases.",
         "estimatedValueUsd": 3500,
-        "note": "offer varies by applicant"
-      }
+        "note": "offer varies by applicant",
+        "spend": "$15,000 in first 3 months"
+      },
+      "rewardCurrency": "Membership Rewards",
+      "signupBonus": {
+        "bonus": "up to 200,000 points",
+        "description": "Earn up to 200,000 Membership Rewards points after you spend $15,000 in eligible purchases in your first 3 months of Card Membership (welcome offers vary and you may not be eligible for an offer). 4X on the top 2 spending categories each billing cycle (first $150,000/yr combined); 3X on flights and prepaid hotels booked via AmexTravel; 1X on all other purchases.",
+        "estimatedValueUsd": 4000,
+        "note": "welcome offers vary and you may not be eligible for an offer",
+        "spend": "$15,000 in first 3 months"
+      },
+      "sourceNote": "seed-2026-09-28: annual fee $375 not displayed on campaign page viewed; fee unverified-2026-09-28"
     },
     {
-      "issuer": "American Express",
-      "cardName": "American Express Business Platinum",
-      "applyUrl": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
       "annualFee": 895,
-      "rewardCurrency": "Membership Rewards",
-      "categoryMultipliers": {
-        "외식": 1,
-        "여행": 5,
-        "마트/식료품": 1,
-        "주유": 1,
-        "기타": 1
-      },
-      "pointValueCpp": 2.0,
-      "sourceNote": "seed-2026-09-28: official page shows annual fee $895 (updated from older $695)",
+      "applyUrl": "https://www.americanexpress.com/us/credit-cards/business/business-credit-cards/american-express-business-platinum-credit-card-amex/",
+      "cardName": "American Express Business Platinum",
       "category": "general",
+      "categoryMultipliers": {
+        "기타": 1,
+        "마트/식료품": 1,
+        "여행": 5,
+        "외식": 1,
+        "주유": 1
+      },
       "isBusiness": true,
+      "issuer": "American Express",
+      "loungeAccess": "Centurion, Priority Pass, Delta Sky Club",
+      "pointValueCpp": 2.0,
+      "previousSignupBonus": null,
+      "rewardCurrency": "Membership Rewards",
       "signupBonus": {
         "bonus": "Up to 300,000 points",
-        "spend": "$20,000 in first 3 months",
         "description": "Applicants may be eligible for up to 300,000 Membership Rewards points after spending $20,000 in the first 3 months; welcome offers vary by applicant. 5X on flights and prepaid hotels booked via AmexTravel; 2X on large and select business purchases (up to $2M/yr); 1X on all other purchases.",
         "estimatedValueUsd": 6000,
-        "note": "offer varies by applicant"
+        "note": "offer varies by applicant",
+        "spend": "$20,000 in first 3 months"
       },
-      "previousSignupBonus": null,
-      "loungeAccess": "Centurion, Priority Pass, Delta Sky Club"
+      "sourceNote": "seed-2026-09-28: official page shows annual fee $895 (updated from older $695)"
     },
     {
-      "issuer": "Capital One",
-      "cardName": "Capital One Spark Cash Plus",
-      "applyUrl": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
       "annualFee": 150,
-      "rewardCurrency": "Cashback",
-      "categoryMultipliers": {
-        "외식": 2,
-        "여행": 5,
-        "마트/식료품": 2,
-        "주유": 2,
-        "기타": 2
-      },
-      "pointValueCpp": 1.0,
-      "sourceNote": "seed-2026-09-28",
+      "applyUrl": "https://www.capitalone.com/small-business/credit-cards/spark-cash-plus/",
+      "cardName": "Capital One Spark Cash Plus",
       "category": "general",
+      "categoryMultipliers": {
+        "기타": 2,
+        "마트/식료품": 2,
+        "여행": 5,
+        "외식": 2,
+        "주유": 2
+      },
       "isBusiness": true,
+      "issuer": "Capital One",
+      "pointValueCpp": 1.0,
+      "previousSignupBonus": null,
+      "rewardCurrency": "Cashback",
       "signupBonus": {
         "bonus": "$2,000 cash",
-        "spend": "$30,000 in first 3 months",
         "description": "Earn a $2,000 cash bonus after spending $30,000 in the first 3 months, plus an additional $2,000 for every $500,000 spent in the first year. Unlimited 2% cash back on every purchase; 5% on hotels, vacation rentals and rental cars booked through Capital One Business Travel.",
-        "estimatedValueUsd": 2000
+        "estimatedValueUsd": 2000,
+        "spend": "$30,000 in first 3 months"
       },
-      "previousSignupBonus": null
+      "sourceNote": "seed-2026-09-28"
     },
     {
-      "issuer": "Capital One",
-      "cardName": "Capital One Venture Business",
-      "applyUrl": "https://www.capitalone.com/small-business/credit-cards/travel-and-miles/",
       "annualFee": 95,
-      "rewardCurrency": "Capital One Miles",
-      "categoryMultipliers": {
-        "외식": 2,
-        "여행": 5,
-        "마트/식료품": 2,
-        "주유": 2,
-        "기타": 2
-      },
-      "pointValueCpp": 1.85,
-      "sourceNote": "seed-2026-09-28: successor to retired Spark Miles for Business; substitution unverified-2026-09-28",
+      "applyUrl": "https://www.capitalone.com/small-business/credit-cards/travel-and-miles/",
+      "cardName": "Capital One Venture Business",
       "category": "general",
+      "categoryMultipliers": {
+        "기타": 2,
+        "마트/식료품": 2,
+        "여행": 5,
+        "외식": 2,
+        "주유": 2
+      },
       "isBusiness": true,
+      "issuer": "Capital One",
+      "pointValueCpp": 1.85,
+      "previousSignupBonus": null,
+      "rewardCurrency": "Capital One Miles",
       "signupBonus": {
         "bonus": "100,000 miles",
-        "spend": "$10,000 in first 3 months",
         "description": "Earn 100,000 bonus miles after spending $10,000 in the first 3 months. Unlimited 2X miles on every purchase; 5X on hotels, vacation rentals and rental cars booked through Capital One Business Travel. Spark Miles for Business was retired 2026-04-14 and replaced by Venture Business.",
-        "estimatedValueUsd": 1850
+        "estimatedValueUsd": 1850,
+        "spend": "$10,000 in first 3 months"
       },
-      "previousSignupBonus": null
+      "sourceNote": "seed-2026-09-28: successor to retired Spark Miles for Business; substitution unverified-2026-09-28"
     },
     {
       "annualFee": 350,
@@ -1634,25 +1637,25 @@
         "maxValueUsd": 360,
         "nights": 1
       },
+      "isBusiness": false,
       "issuer": "Chase",
       "pointValueCpp": 0.6,
+      "previousSignupBonus": {
+        "bonus": "200,000 points",
+        "description": "Earn 200,000 bonus points after you spend $5,000 in the first 3 months from account opening, plus 10,000 more when you add an authorized user. Card launched October 2026: 60,000-point anniversary free night, $300/yr IHG F&B credits ($75/quarter), $200 airline credit, Platinum Elite status.",
+        "estimatedValueUsd": 1200,
+        "note": "10,000 points require adding an authorized user; limited-time, ends 2026-11-18",
+        "spend": "$5,000 in 3 months"
+      },
       "rewardCurrency": "IHG One Rewards",
       "signupBonus": {
         "bonus": "150,000 points",
-        "spend": "$4,000 in 3 months",
         "description": "Earn 150,000 bonus points after you spend $4,000 in the first 3 months from account opening, plus 10,000 more when you add an authorized user. Card launched October 2026: 60,000-point anniversary free night, $300/yr IHG F&B credits ($75/quarter), $200 airline credit, Platinum Elite status.",
         "estimatedValueUsd": 900,
-        "note": "10,000 points require adding an authorized user"
+        "note": "10,000 points require adding an authorized user",
+        "spend": "$4,000 in 3 months"
       },
-      "sourceNote": "added-2026-10-05: 6 independent launch sources agree on terms (NerdWallet, TPG, dannydealguru, onemileatatime, joinkudos, creditodds); applyUrl pattern-verified via HTTP 200 (content not yet read); official Chase page re-verification of offer terms still needed",
-      "isBusiness": false,
-      "previousSignupBonus": {
-        "bonus": "200,000 points",
-        "spend": "$5,000 in 3 months",
-        "description": "Earn 200,000 bonus points after you spend $5,000 in the first 3 months from account opening, plus 10,000 more when you add an authorized user. Card launched October 2026: 60,000-point anniversary free night, $300/yr IHG F&B credits ($75/quarter), $200 airline credit, Platinum Elite status.",
-        "estimatedValueUsd": 1200,
-        "note": "10,000 points require adding an authorized user; limited-time, ends 2026-11-18"
-      }
+      "sourceNote": "added-2026-10-05: 6 independent launch sources agree on terms (NerdWallet, TPG, dannydealguru, onemileatatime, joinkudos, creditodds); applyUrl pattern-verified via HTTP 200 (content not yet read); official Chase page re-verification of offer terms still needed"
     },
     {
       "airlineBonusMiles": 50000,
@@ -1668,21 +1671,21 @@
         "외식": 1,
         "주유": 2
       },
+      "isBusiness": false,
       "issuer": "Chase",
       "pointValueCpp": 1.2,
       "rewardCurrency": "United MileagePlus",
       "signupBonus": {
         "bonus": "up to 50,000 miles",
-        "spend": "$1,000 in 3 months",
         "description": "Earn up to 50,000 bonus miles: 40,000 after $1,000 in 3 months, plus 10,000 for adding an authorized user",
         "estimatedValueUsd": 600,
-        "note": "10,000 miles for adding an authorized user; limited-time elevated offer, highest-ever Gateway offer (verified on the official Chase page 2026-10-16: headline up to 40,000 + 10,000 for authorized user)"
+        "note": "10,000 miles for adding an authorized user; limited-time elevated offer, highest-ever Gateway offer (verified on the official Chase page 2026-10-16: headline up to 40,000 + 10,000 for authorized user)",
+        "spend": "$1,000 in 3 months"
       },
-      "sourceNote": "added-2026-10-05: Oct 2026 all-time-high 50k offer (NerdWallet, TPG, CNN Underscored, Travel on Points agree); applyUrl pattern-verified via HTTP 200 (content not yet read); earn rates per NerdWallet comparison table, pending official verification",
-      "isBusiness": false
+      "sourceNote": "added-2026-10-05: Oct 2026 all-time-high 50k offer (NerdWallet, TPG, CNN Underscored, Travel on Points agree); applyUrl pattern-verified via HTTP 200 (content not yet read); earn rates per NerdWallet comparison table, pending official verification"
     }
   ],
   "notes": "Seed data for offline card-spec lookup. Travel multipliers reflect the highest commonly available rate including issuer travel portals. pointValueCpp values are third-party estimates (TPG/NerdWallet style valuations) as of Sep 2026, not issuer promises. signupBonus entries are a snapshot of publicly advertised welcome offers as of Sep 27, 2026; offers change frequently and limited-time flags may expire. Verify against issuer terms before applying.",
-  "updatedAt": "2026-12-17",
+  "updatedAt": "2026-12-18",
   "version": 1
 }
