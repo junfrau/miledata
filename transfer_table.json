@@ -1,5 +1,5 @@
 {
-  "notes": "Ratios verified Oct 1, 2026 via point.me / frequentmiler / upgradedpoints / awardwallet / thepointsguy / nerdwallet. bonusPct is an extra transfer bonus active now (0 = none). transferTime is included only where confirmed. CITI, CAP1 and BILT programs added Oct 1, 2026. Bilt to World of Hyatt changes from 1:1 to 4:3 effective Jan 1, 2027 (announced Oct 1, 2026; 1:1 rate stays live through Dec 31, 2026).",
+  "notes": "Ratios verified Oct 1, 2026 via point.me / frequentmiler / upgradedpoints / awardwallet / thepointsguy / nerdwallet. bonusPct is an extra transfer bonus active now (0 = none). transferTime is included only where confirmed. CITI, CAP1 and BILT programs added Oct 1, 2026. Bilt to World of Hyatt changed from 1:1 to 4:3 effective Jan 1, 2027.",
   "programs": [
     {
       "id": "UR",
@@ -12,7 +12,7 @@
           "transferTime": "instant"
         },
         {
-          "note": "10% bonus for Chase Air Canada Aeroplan cardmembers on single transfers of 50,000+ points (cap 25,000 bonus points/calendar year); ends Dec 31, 2026, benefit retired after 2026",
+          "note": "10% bonus for Chase Air Canada Aeroplan cardmembers on single transfers of 50,000+ points ended Dec 31, 2026; benefit retired after 2026",
           "ratio": "1:1",
           "to": "Air Canada Aeroplan",
           "transferTime": "instant"
@@ -164,9 +164,6 @@
           "to": "Iberia Club"
         },
         {
-          "bonusExpires": "2026-12-31",
-          "bonusPct": 30,
-          "note": "30% transfer bonus Dec 14-31, 2026 (1,000 MR = 2,600 Hilton); may be targeted - confirm on signed-in Amex transfer screen",
           "ratio": "1:2",
           "to": "Hilton Honors"
         },
@@ -348,9 +345,7 @@
           "to": "Cathay Pacific Asia Miles"
         },
         {
-          "bonusExpires": "2026-12-31",
-          "bonusPct": 30,
-          "note": "Added Nov 2, 2026; 30% launch bonus extended through 11:59pm ET Dec 31, 2026 (975 miles per 1,000 Cap1 miles); Star Alliance partner",
+          "note": "Added Nov 2, 2026; 30% launch bonus ended Dec 31, 2026; Star Alliance partner",
           "ratio": "2:1.5",
           "to": "Copa Airlines ConnectMiles"
         },
@@ -559,8 +554,8 @@
           "transferTime": "1-2 days"
         },
         {
-          "note": "1:1 through Dec 31, 2026; drops to 4:3 on Jan 1, 2027 for all members",
-          "ratio": "1:1",
+          "note": "4:3 since Jan 1, 2027 (was 1:1 through Dec 31, 2026)",
+          "ratio": "4:3",
           "to": "World of Hyatt",
           "transferTime": "instant"
         },
@@ -582,5 +577,5 @@
       ]
     }
   ],
-  "updatedAt": "2026-12-31"
+  "updatedAt": "2027-01-01"
 }
