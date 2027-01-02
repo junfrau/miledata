@@ -1,5 +1,5 @@
 {
-  "notes": "Ratios verified Oct 1, 2026 via point.me / frequentmiler / upgradedpoints / awardwallet / thepointsguy / nerdwallet. bonusPct is an extra transfer bonus active now (0 = none). transferTime is included only where confirmed. CITI, CAP1 and BILT programs added Oct 1, 2026. Bilt to World of Hyatt changed from 1:1 to 4:3 effective Jan 1, 2027.",
+  "notes": "Ratios verified Oct 1, 2026 via point.me / frequentmiler / upgradedpoints / awardwallet / thepointsguy / nerdwallet. bonusPct is an extra transfer bonus active now (0 = none). transferTime is included only where confirmed. CITI, CAP1 and BILT programs added Oct 1, 2026. Bilt to World of Hyatt changed from 1:1 to 4:3 effective Jan 1, 2027. CITI to Malaysia Airlines Enrich removed Jan 2, 2027 (partnership ended Mar 2022; absent from Citi official partner list).",
   "programs": [
     {
       "id": "UR",
@@ -241,11 +241,6 @@
           "ratio": "1:1",
           "to": "JetBlue TrueBlue",
           "transferTime": "instant"
-        },
-        {
-          "ratio": "1:1",
-          "to": "Malaysia Airlines Enrich",
-          "transferTime": "1-2 days"
         },
         {
           "ratio": "1:1",
@@ -577,5 +572,5 @@
       ]
     }
   ],
-  "updatedAt": "2027-01-01"
+  "updatedAt": "2027-01-02"
 }
